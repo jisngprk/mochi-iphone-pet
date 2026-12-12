@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="pet-svg" class="pet" viewBox="0 0 400 260" role="img" aria-label="Mochi" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse id="shadow" data-part="shadow" data-pivot="200 246" cx="200" cy="246" rx="103" ry="9" fill="#355c42" opacity=".29"/>
+  <g id="tail" data-part="tailBase" data-pivot="106 191">
+    <g id="tailCat" stroke="#834320" stroke-width="4">
+      <path d="M119 181Q91 172 78 151L57 164Q74 198 113 202"/>
+      <g data-part="tailMid" data-pivot="71 161">
+        <path d="M81 157Q64 138 72 116L44 107Q33 137 60 170"/>
+        <path fill="#cc6b27" stroke="none" d="M45 146Q59 149 70 137L73 148Q67 157 50 156Z"/>
+        <g data-part="tailTip" data-pivot="57 119">
+          <path d="M70 125Q74 113 84 109C111 92 82 63 57 86Q44 95 42 115"/>
+          <path fill="#c76a22" stroke="none" d="M44 106Q61 103 74 113L70 122Q61 112 43 115Z"/>
+          <path data-part="tailCream" data-pivot="70 100" fill="#fff0cb" stroke="none" d="M53 93Q70 91 77 108C104 93 84 64 53 93"/>
+        </g>
+      </g>
+    </g>
+    <g id="tailDog" opacity="0"/><g id="tailRabbit" opacity="0"/>
+  </g>
+  <g id="legBR" data-part="haunchR" data-pivot="158 210">
+    <path d="M146 197h24v39h-23Z"/>
+    <path data-part="hindPawR" data-pivot="158 232" fill="#ebbe8e" d="M147 229Q176 224 177 240Q176 247 148 244Z"/>
+  </g>
+  <g id="legFR" data-part="frontLegR" data-pivot="272 210">
+    <path d="M259 194h24v40h-24Z"/>
+    <path data-part="frontPawR" data-pivot="272 232" fill="#ebbe8e" d="M259 229Q288 224 289 240Q291 247 261 244Z"/>
+  </g>
+  <g id="body" data-part="body" data-pivot="200 190">
+    <ellipse cx="200" cy="187" rx="105" ry="50"/>
+    <ellipse id="belly" data-part="belly" data-pivot="200 213" cx="201" cy="211" rx="77" ry="24"/>
+    <path id="mark1" data-part="stripeL" data-pivot="138 147" d="M126 151Q146 137 147 145L141 169Q136 176 126 151Z"/>
+    <path id="mark2" data-part="stripeM" data-pivot="167 143" d="M155 143L176 140Q174 169 168 171Q161 171 155 143"/>
+    <path id="mark3" data-part="stripeR" data-pivot="196 141" d="M187 140L205 139Q198 171 193 167Z"/>
+    <ellipse data-part="neck" data-pivot="268 164" cx="265" cy="164" rx="34" ry="30" fill="#da7f2a"/>
+    <path data-part="chest" data-pivot="268 182" d="M241 157Q298 153 298 184L285 213L282 204L261 220L243 197L239 201Z" fill="#fff1ce"/>
+    <g id="costumeBody" data-part="costumeBody" data-pivot="200 192" opacity="0">
+      <ellipse id="costumeBodyFill" cx="200" cy="188" rx="85" ry="44"/>
+    </g>
+  </g>
+  <g id="legBL" data-part="haunchL" data-pivot="138 210">
+    <path d="M121 186Q114 199 125 237H149L152 206"/>
+    <path data-part="hindPawL" data-pivot="138 232" fill="#ffeac5" d="M123 228Q153 222 155 238Q158 248 129 245Q122 243 123 228"/>
+  </g>
+  <g id="legFL" data-part="frontLegL" data-pivot="252 210">
+    <path d="M235 186L238 237H262L263 199"/>
+    <path data-part="frontPawL" data-pivot="252 232" fill="#ffeac5" d="M237 228Q267 223 269 238Q271 248 244 245Q236 244 237 228"/>
+  </g>
+  <g id="head" data-part="head" data-pivot="300 150">
+    <g id="earCat">
+      <g data-part="earOuterL" data-pivot="260 112">
+        <path d="M241 121Q228 61 239 63Q260 67 285 103Z"/>
+        <path data-part="earInnerL" data-pivot="258 108" fill="#ff9962" d="M247 114Q237 72 244 75Q260 84 271 104Z"/>
+        <path data-part="earTuftL" data-pivot="258 108" fill="#fff0c8" d="M253 115L245 102L255 104L252 94L271 108Z"/>
+      </g>
+      <g data-part="earOuterR" data-pivot="340 111">
+        <path d="M315 103Q343 66 359 64Q368 65 354 123Z"/>
+        <path data-part="earInnerR" data-pivot="342 108" fill="#ff9962" d="M328 102Q351 72 354 77L349 110Z"/>
+        <path data-part="earTuftR" data-pivot="342 108" fill="#fff0c8" d="M328 109L345 94L344 102L353 101L341 115Z"/>
+      </g>
+    </g>
+    <g id="earDog" opacity="0"/><g id="earRabbit" opacity="0"/>
+    <ellipse cx="300" cy="145" rx="63" ry="53" stroke="#834320" stroke-width="4"/>
+    <path data-part="cheekL" data-pivot="247 158" d="M240 140Q235 153 226 151L234 158L226 160Q232 170 252 178" stroke="#834320" stroke-width="3"/>
+    <path data-part="cheekR" data-pivot="352 158" d="M361 141Q365 151 374 151L366 157L373 161Q366 171 349 177" stroke="#834320" stroke-width="3"/>
+    <path d="M281 97q4 24 8 14l2-17m1 1q10 48 15-1m5 1q-2 37 11 4" fill="#ca6b22"/>
+    <path data-part="tuft" data-pivot="298 98" d="M307 95Q294 92 292 82L288 92L280 90L290 99L285 106Z" stroke="#834320" stroke-width="2"/>
+    <path data-part="browL" data-pivot="279 123" d="M272 124Q281 115 286 123Z" fill="#884222"/>
+    <path data-part="browR" data-pivot="330 123" d="M323 123Q326 115 337 124Z" fill="#884222"/>
+    <g id="eyeL">
+      <ellipse data-part="scleraL" data-pivot="278 146" cx="278" cy="146" rx="16" ry="16" fill="#fff6de"/>
+      <g data-part="irisL" data-pivot="280 146">
+        <ellipse cx="280" cy="146" rx="13" ry="15" fill="#208689"/>
+        <ellipse id="pupilL" data-part="pupilL" data-pivot="280 146" cx="280" cy="146" rx="9" ry="11" fill="#133540"/>
+        <circle data-part="glintL" data-pivot="275 140" cx="275" cy="140" r="3.5" fill="white"/>
+        <circle data-part="reflectionL" data-pivot="286 152" cx="286" cy="152" r="2" fill="#88f8ec"/>
+      </g>
+      <path data-part="upperLidL" data-pivot="278 146" d="M261 144C265 125 290 125 294 144" stroke="#522417" stroke-width="3" fill="none"/>
+      <path data-part="lowerLidL" data-pivot="278 146" d="M262 147Q277 177 294 147" stroke="#b06a37" fill="none"/>
+    </g>
+    <g id="eyeR">
+      <ellipse data-part="scleraR" data-pivot="330 146" cx="330" cy="146" rx="16" ry="16" fill="#fff6de"/>
+      <g data-part="irisR" data-pivot="329 146">
+        <ellipse cx="329" cy="146" rx="13" ry="15" fill="#208689"/>
+        <ellipse id="pupilR" data-part="pupilR" data-pivot="329 146" cx="329" cy="146" rx="9" ry="11" fill="#133540"/>
+        <circle data-part="glintR" data-pivot="324 140" cx="324" cy="140" r="3.5" fill="white"/>
+        <circle data-part="reflectionR" data-pivot="335 152" cx="335" cy="152" r="2" fill="#88f8ec"/>
+      </g>
+      <path data-part="upperLidR" data-pivot="330 146" d="M314 144C318 125 342 125 346 144" stroke="#522417" stroke-width="3" fill="none"/>
+      <path data-part="lowerLidR" data-pivot="330 146" d="M314 147Q330 177 346 147" stroke="#b06a37" fill="none"/>
+    </g>
+    <g fill="none" stroke="#62341d" stroke-width="3" opacity="0" data-closed="">
+      <path data-part="closedL" data-pivot="278 146" d="M265 147q13-12 25 1"/>
+      <path data-part="closedR" data-pivot="330 146" d="M317 148q13-12 25-1"/>
+    </g>
+    <g id="blush" fill="#ea774f">
+      <ellipse data-part="blushL" data-pivot="267 165" cx="267" cy="165" rx="10" ry="4"/>
+      <ellipse data-part="blushR" data-pivot="342 165" cx="342" cy="165" rx="10" ry="4"/>
+    </g>
+    <g data-part="muzzle" data-pivot="304 171">
+      <ellipse cx="304" cy="169" rx="17" ry="15" fill="#fff2ce"/>
+      <path id="nose" data-part="nose" data-pivot="304 162" fill="#d7654a" d="M299 160Q304 157 309 160Q304 172 299 160"/>
+      <g id="mouth" stroke="#6c331f" stroke-width="2.5" fill="none">
+        <path data-part="mouthClosed" data-pivot="304 169" d="M294 168Q298 176 304 168Q312 176 315 168"/>
+        <g data-part="mouthOpen" data-pivot="304 169" fill="#642326">
+          <path d="M294 168Q304 192 314 168Z"/>
+          <ellipse data-part="tongue" data-pivot="304 174" cx="304" cy="175" rx="5" ry="3" fill="#ff857d" stroke="none"/>
+        </g>
+      </g>
+    </g>
+    <g id="whiskers" stroke="#81432b" stroke-width="2">
+      <path data-part="whiskersL" data-pivot="260 163" d="M260 159L219 151M258 165L223 173"/>
+      <path data-part="whiskersR" data-pivot="349 163" d="M349 159L386 151M349 165L385 173"/>
+    </g>
+    <g id="costumeHead" data-part="costumeHead" data-pivot="300 100" opacity="0">
+      <path id="costumeHeadFill" d="M253 111Q300 43 349 111L345 119Q300 99 256 119Z"/>
+      <circle cx="300" cy="78" r="9" fill="#fff"/>
+    </g>
+    <g id="costumeNeck" data-part="costumeNeck" data-pivot="277 194" opacity="0">
+      <path id="costumeNeckFill" d="M242 182L274 214L307 197Q268 196 242 182Z"/>
+    </g>
+  </g>
+</svg>

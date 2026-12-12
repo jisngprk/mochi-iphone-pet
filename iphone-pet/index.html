@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en" data-release="2026.12.12.3">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fff0d4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#292541" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Mochi">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Mochi</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="icon" href="./icons/icon-192.png" type="image/png">
+  <link rel="stylesheet" href="./mobile.css">
+</head>
+<body>
+  <div id="boot" role="status">
+    <img src="./icons/icon-192.png" width="84" height="84" alt="">
+    <strong>Mochi</strong>
+    <p id="boot-message">If Mochi doesn’t appear, check your connection.</p>
+    <a class="primary" href="./" id="retry">Try again</a>
+    <button id="original" hidden>Download original save</button>
+  </div>
+  <main id="app" inert>
+    <section id="habitat">
+      <div class="floor" aria-hidden="true"></div>
+      <div class="room" aria-hidden="true"></div>
+      <header>
+        <button class="chip" id="status" aria-haspopup="dialog">
+          <img alt="" src="./icons/icon-192.png" width="46" height="46">
+          <span><b id="name">Mochi</b><span class="mood" id="mood"></span></span>
+          <svg class="icon" aria-hidden="true"><use href="./assets/ui.svg#right"/></svg>
+        </button>
+        <button class="circle" id="more" aria-haspopup="dialog" data-label="more">
+          <svg aria-hidden="true" width="28" height="24" fill="currentColor" viewBox="0 0 28 24">
+            <circle cx="5" cy="12" r="2.6"/><circle cx="14" cy="12" r="2.6"/><circle cx="23" cy="12" r="2.6"/>
+          </svg>
+        </button>
+      </header>
+      <div id="stage" data-label="playArea" role="group">
+        <div id="ambient" aria-hidden="true"></div>
+        <div id="bubble" hidden></div>
+        <div id="spark" aria-hidden="true" hidden></div>
+        <button id="pet" data-label="stroke" aria-describedby="bubble"></button>
+        <div id="landing" hidden aria-hidden="true"></div>
+        <button id="toy"></button>
+        <div id="meal-art" hidden aria-hidden="true"><svg><use href="./assets/ui.svg#feed"/></svg></div>
+      </div>
+      <div id="notices">
+        <button id="warning" hidden></button>
+        <div id="update" hidden>
+          <span id="update-text" data-text="update"></span>
+          <button id="later" data-text="later"></button>
+          <button class="primary" id="apply-update" data-text="updateNow"></button>
+        </div>
+        <div id="install-tip" hidden>
+          <button data-go="install" data-text="install"></button>
+          <button id="dismiss-install" data-label="close"><svg class="icon" aria-hidden="true"><use href="./assets/ui.svg#close"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section id="tray" data-label="care">
+      <div id="gauges" class="gauges"></div>
+      <nav id="care" data-label="care">
+        <button id="feed"><svg aria-hidden="true"><use href="./assets/ui.svg#feed"/></svg><span data-text="feed"></span><small id="wait" hidden></small></button>
+        <button id="stroke"><svg aria-hidden="true"><use href="./assets/ui.svg#pet"/></svg><span data-text="stroke"></span></button>
+        <button id="play"><svg aria-hidden="true"><use href="./assets/ui.svg#play"/></svg><span data-text="play"></span></button>
+        <button id="nap"><svg aria-hidden="true"><use href="./assets/ui.svg#nap"/></svg><span data-text="nap"></span></button>
+      </nav>
+      <footer>
+        <button id="offline" data-go="install"><svg class="icon" aria-hidden="true"><use href="./assets/ui.svg#check"/></svg><span></span></button>
+        <button id="shop" data-go="shop" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="./assets/ui.svg#shop"/></svg><span data-text="shop"></span></button>
+      </footer>
+    </section>
+  </main>
+  <div class="sr" id="announcement" role="status" aria-atomic="true"></div>
+  <dialog id="sheet" aria-labelledby="heading">
+    <div id="panel">
+      <div class="sheet-head">
+        <button id="back" data-label="back" hidden><svg class="icon" aria-hidden="true"><use href="./assets/ui.svg#right"/></svg></button>
+        <h1 id="heading"></h1>
+        <button id="close" data-label="close" autofocus><svg class="icon" aria-hidden="true"><use href="./assets/ui.svg#close"/></svg></button>
+      </div>
+      <p id="sheet-message" role="status" hidden></p>
+      <div id="scroll">
+        <section data-page="status" hidden>
+          <h2 id="status-name"></h2>
+          <p id="observation"></p>
+          <div class="gauges" id="details"></div>
+          <p id="next-meal"></p>
+          <h2 id="points"></h2>
+          <ul id="history"></ul>
+          <button data-go="controls" data-text="controls"></button>
+        </section>
+        <section data-page="more" hidden>
+          <form id="rename">
+            <label for="pet-name" data-text="name"></label>
+            <div class="pair"><input id="pet-name" type="text" autocomplete="off" enterkeyhint="done" maxlength="32"><button type="submit" class="primary" data-text="save"></button></div>
+          </form>
+          <label for="personality" data-text="personality"></label>
+          <select id="personality"></select>
+          <label for="language" data-text="language"></label>
+          <select id="language"><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option></select>
+          <label class="switch"><span data-text="motion"></span><input type="checkbox" id="reduce"></label>
+          <div class="links">
+            <button data-go="shop" data-text="shop"></button>
+            <button data-go="controls" data-text="controls"></button>
+            <button data-go="backup" data-text="backup"></button>
+            <button data-go="install" data-text="offline"></button>
+            <button data-go="diagnostics" data-text="diagnostics"></button>
+          </div>
+          <small id="release"></small>
+        </section>
+        <section data-page="controls" hidden>
+          <p data-text="how"></p>
+          <p data-text="howToy"></p>
+          <h2 data-text="move"></h2>
+          <div class="group"><button data-move="0" data-text="leftSide"></button><button data-move="0.5" data-text="center"></button><button data-move="1" data-text="rightSide"></button></div>
+          <p data-text="limits"></p>
+        </section>
+        <section data-page="shop" hidden>
+          <p class="demo" data-text="demo"></p>
+          <div class="group" id="categories">
+            <button data-kind="costume" data-text="costumes"></button>
+            <button data-kind="toy" data-text="toys"></button>
+            <button data-kind="personality" data-text="traits"></button>
+          </div>
+          <ul id="products"></ul>
+          <button id="reset" data-text="resetDemo"></button>
+          <div id="confirm-reset" hidden>
+            <p data-text="resetWarning"></p>
+            <div class="pair"><button id="keep" data-text="cancel"></button><button id="erase" data-text="reset"></button></div>
+          </div>
+        </section>
+        <section data-page="backup" hidden>
+          <p id="backup-note" data-text="backupNote"></p>
+          <div class="pair">
+            <button id="export" class="primary" data-text="download"></button>
+            <button id="share" data-text="share"></button>
+          </div>
+          <p data-text="transfer"></p>
+          <input type="file" hidden id="file" accept=".json,application/json">
+          <button id="import" data-text="import"></button>
+          <div id="preview" hidden>
+            <h2 data-text="replace"></h2>
+            <p id="preview-info"></p>
+            <p data-text="replaceNote"></p>
+            <div class="pair"><button id="cancel-import" data-text="cancel"></button><button id="restore" class="primary" data-text="restore"></button></div>
+          </div>
+        </section>
+        <section data-page="install" hidden>
+          <h2 id="availability"></h2>
+          <p id="offline-note"></p>
+          <button id="retry-offline" data-text="retry"></button>
+          <button id="install-update" data-text="updateNow" hidden></button>
+          <div id="home-help">
+            <h2 data-text="install"></h2>
+            <p data-text="steps"></p>
+          </div>
+          <p data-text="transfer"></p>
+          <button data-go="backup" data-text="backup"></button>
+        </section>
+        <section data-page="diagnostics" hidden>
+          <p data-text="measureHelp"></p>
+          <button id="measure"></button>
+          <p class="report" id="report"></p>
+        </section>
+      </div>
+    </div>
+  </dialog>
+  <script src="../shared/items.js"></script>
+  <script src="../shared/store.js"></script>
+  <script src="../shared/featureCopy.js"></script>
+  <script src="../shared/experience.js"></script>
+  <script src="../shared/actions.js"></script>
+  <script src="../shared/sceneArt.js"></script>
+  <script src="../shared/physics.js"></script>
+  <script src="../mvp/mover.js"></script>
+  <script src="../pet/petRig.js"></script>
+  <script src="../pet/petBrain.js"></script>
+  <script src="../pet/petPhoto.js"></script>
+  <script src="../shared/photoScene.js"></script>
+  <script type="module" src="./main.mjs"></script>
+</body>
+</html>

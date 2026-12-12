@@ -1,0 +1,31 @@
+/* Authored, self-contained SVG silhouettes. Registry keys are the only input. */
+(function(g){'use strict';
+var art={
+'pet-scene-mat':'<ellipse cx="260" cy="50" rx="258" ry="48" fill="#ddc9a6"/><path d="M30 47Q260 110 490 47M55 35Q260 84 465 35" fill="none" stroke="#aa906a" stroke-width="3"/>',
+'pet-scene-paper':'<path d="M4 4H816V535Q410 575 4 535Z" fill="#f4ead5"/><path d="M4 525Q410 558 816 525" stroke="#ddcdb2" fill="none" stroke-width="3"/>',
+'pet-scene-bed':'<ellipse cx="175" cy="57" rx="173" ry="55" fill="#b96a4f"/><ellipse cx="175" cy="47" rx="135" ry="34" fill="#dfcdb0"/><path d="M40 73Q175 126 310 73" stroke="#92503e" fill="none" stroke-width="3"/>',
+'pet-scene-tunnel':'<path d="M5 178V105Q10 2 155 5Q298 2 315 110V178Z" fill="#c29b67"/><ellipse cx="156" cy="112" rx="113" ry="65" fill="#68513b"/><path d="M25 95L45 170M285 92L266 170" stroke="#9c784c" stroke-width="5"/>',
+'pet-scene-window':'<rect x="3" y="3" width="354" height="334" rx="12" fill="#cdb38b"/><rect x="20" y="20" width="320" height="300" fill="#fff0ce"/><path d="M180 20V320M20 165H340" stroke="#cdb38b" stroke-width="14"/><path d="M24 180L166 180L118 315H24Z" fill="#fff7e6"/>',
+'pet-scene-fern':'<path d="M38 164H112L102 225H48Z" fill="#719079"/><path d="M75 170V45" stroke="#54745b" stroke-width="5"/><g fill="#799465"><ellipse cx="49" cy="80" rx="18" ry="45" transform="rotate(-40 49 80)"/><ellipse cx="100" cy="80" rx="18" ry="45" transform="rotate(40 100 80)"/><ellipse cx="40" cy="128" rx="17" ry="40" transform="rotate(-55 40 128)"/><ellipse cx="110" cy="127" rx="17" ry="40" transform="rotate(55 110 127)"/><ellipse cx="75" cy="45" rx="16" ry="43"/></g>',
+'char-scene-rug':'<ellipse cx="220" cy="45" rx="218" ry="43" fill="#7eaaa1"/><ellipse cx="220" cy="43" rx="205" ry="34" fill="#a8c7be"/>',
+'char-scene-paper':'<path d="M3 3H817V548Q410 566 3 548Z" fill="#e9e6dd"/><path d="M45 4V548" stroke="#cfcbc0" stroke-width="2"/>',
+'char-scene-table':'<path d="M28 45H46L42 168H26ZM176 45H194L198 168H180Z" fill="#b89563"/><rect x="3" y="25" width="214" height="22" rx="8" fill="#d1b380"/><ellipse cx="110" cy="25" rx="107" ry="22" fill="#e1c99f"/>',
+'char-scene-lamp':'<ellipse cx="78" cy="340" rx="65" ry="9" fill="#303e57"/><path d="M78 330V83" stroke="#303e57" stroke-width="10"/><ellipse cx="78" cy="95" rx="73" ry="70" fill="#f6e8c5"/><path d="M39 8H117L151 110H4Z" fill="#eee9d9"/><path d="M10 109H145" stroke="#d4cbb3" stroke-width="5"/>',
+'char-scene-screen':'<path d="M3 30L198 3V450L3 421ZM201 3H399V450H201ZM402 3L597 30V421L402 450Z" fill="#c4cdb7" stroke="#ad9874" stroke-width="5"/><path d="M22 48L177 26M223 26H377M425 26L578 48" stroke="#dfe3d4" stroke-width="5"/>',
+'char-scene-mobile':'<path d="M115 2H150M133 3V88" stroke="#ad9874" stroke-width="4"/><path d="M7 133L113 89L244 136L142 151L111 217L92 155Z" fill="#eee8d8"/><path d="M113 89L142 151L92 155M142 151L244 136" fill="none" stroke="#b8ac92" stroke-width="3"/>',
+ball:'<circle cx="32" cy="32" r="30" fill="#b86045"/><path d="M4 24Q32 44 60 24M12 52Q32 39 52 52" fill="none" stroke="#fff4df" stroke-width="5"/>',
+yarn:'<circle cx="31" cy="30" r="28" fill="#bc8090"/><path d="M7 17Q30 38 55 17M5 30Q30 51 58 30M12 47Q30 60 50 47M52 49Q67 58 58 62" fill="none" stroke="#875466" stroke-width="3"/>',
+'fish-toy':'<path d="M2 30Q20 3 53 18L77 5L73 30L77 55L53 42Q20 57 2 30" fill="#78a89c"/><circle cx="19" cy="25" r="4" fill="#263c3a"/>',
+laser:'<circle cx="32" cy="32" r="27" fill="#f4c6b5"/><circle cx="32" cy="32" r="12" fill="#b54337"/>',
+feather:'<path d="M20 62L40 4" stroke="#ac9577" stroke-width="4"/><ellipse cx="36" cy="25" rx="16" ry="24" fill="#bda8a7" transform="rotate(20 36 25)"/>',
+tea:'<ellipse cx="44" cy="62" rx="42" ry="7" fill="#d1cbb9"/><path d="M67 18H78Q98 38 69 47" fill="none" stroke="#c5bca4" stroke-width="8"/><path d="M9 15H72L65 57Q40 69 17 57Z" fill="#eee6d4"/><ellipse cx="40" cy="15" rx="31" ry="10" fill="#8d6f44"/>',
+mic:'<path d="M35 58V116M10 124H60" stroke="#374259" stroke-width="8"/><rect x="12" y="2" width="46" height="69" rx="23" fill="#6d7888"/><path d="M21 20H49M20 32H50M21 44H49" stroke="#c9d0d1" stroke-width="4"/>',
+book:'<path d="M4 6Q32 0 60 13Q87 0 116 6V76Q87 67 60 82Q31 68 4 76Z" fill="#e8dfc8" stroke="#6b8c7d" stroke-width="4"/><path d="M60 14V78M14 26H47M72 26H105M14 40H47M72 40H105" stroke="#b4aa94" stroke-width="2"/>',
+gift:'<rect x="10" y="23" width="80" height="68" rx="4" fill="#a7c4b7"/><rect x="4" y="15" width="92" height="18" rx="3" fill="#779a8d"/><path d="M45 17V91M50 18Q13 7 31 3Q44 0 50 18Q58 0 74 4Q85 12 50 18" fill="none" stroke="#eee1bd" stroke-width="9"/>',
+umbrella:'<path d="M90 74V191Q90 224 62 207" fill="none" stroke="#374259" stroke-width="7"/><path d="M5 81Q90 -30 175 81Q151 65 132 83Q108 65 90 83Q68 65 47 83Q24 65 5 81" fill="#94b7ac"/><path d="M90 7Q63 30 47 83M90 7Q119 30 132 83" stroke="#628c80" fill="none" stroke-width="3"/>'
+};
+var snacks=['pet-crunch','pet-soft-bite','pet-broth','pet-garden','char-hojicha','char-yuzu','char-biscuit','char-jelly'];
+snacks.forEach(function(id,i){art[id]=i===0?'<path d="M32 3L40 22L61 24L45 39L50 61L32 49L14 61L19 39L3 24L24 22Z" fill="#c39451"/>':i===2||i===4||i===5?'<path d="M6 21H48L44 53H12Z" fill="#c9b894"/><path d="M48 25Q68 20 58 42H46" stroke="#907656" stroke-width="5" fill="none"/><ellipse cx="27" cy="21" rx="21" ry="7" fill="#8e7145"/>':i===7?'<path d="M15 13Q32 2 49 13L58 54H6Z" fill="#d3a191"/><ellipse cx="32" cy="54" rx="29" ry="7" fill="#eee5d7"/>':'<ellipse cx="32" cy="32" rx="28" ry="22" fill="'+(i===3?'#92a376':'#cba273')+'"/><path d="M18 20L45 42M19 43L44 20" stroke="#a2855c" stroke-width="3"/>';});
+function svg(id,doc){if(!Object.hasOwn(art,id))return null;doc=doc||document;var Items=g.CompanionItems,def=Items&&Items.byId(id);var size=def&&def.kind!=='snack'?def.size:{w:64,h:64};var root=doc.createElementNS('http://www.w3.org/2000/svg','svg');root.setAttribute('xmlns','http://www.w3.org/2000/svg');root.setAttribute('viewBox','0 0 '+size.w+' '+size.h);root.setAttribute('width',size.w);root.setAttribute('height',size.h);root.innerHTML=art[id];return root;}
+var api={has:function(id){return Object.hasOwn(art,id);},svg:svg,ids:Object.keys(art)};if(typeof module==='object')module.exports=api;g.SceneArt=api;
+})(typeof window!=='undefined'?window:globalThis);

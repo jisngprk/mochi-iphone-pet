@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 244" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="boards" x2="0" y2="1">
+      <stop stop-color="#dfa66c"/><stop offset=".2" stop-color="#f0c083"/><stop offset=".7" stop-color="#ffe0ad"/><stop offset="1" stop-color="#e5ae76"/>
+    </linearGradient>
+    <linearGradient id="mat" x2=".1" y2="1">
+      <stop stop-color="#afd0a6"/><stop offset="1" stop-color="#89b69b"/>
+    </linearGradient>
+    <g id="plank">
+      <path d="M0 0h390M0 31h390M0 75h390M0 132h390M0 205h390M95 0l-8 31m179 0 10 44M144 75l-9 57m180 0 27 73M77 205l-22 39" fill="none"/>
+    </g>
+    <g id="flower">
+      <path d="M0-3C3-10 9-3 4 0 10 3 4 9 1 4-1 11-7 6-4 2-11 1-7-6 0-3" fill="#fff9db"/>
+      <circle r="2" fill="#e2ad5d"/>
+    </g>
+    <path id="spark" d="M0-7Q0-1 6 0 0 1 0 7 0 1-6 0 0-1 0-7Z" fill="#fff7d8"/>
+  </defs>
+  <path fill="url(#boards)" d="M0 0h390v244H0z"/>
+  <use href="#plank" stroke="#cd915d" stroke-width="2.5" opacity=".54"/>
+  <use href="#plank" stroke="#ffe6b9" stroke-width="2.3" transform="translate(0 2)" opacity=".7"/>
+  <path d="M17 15q33-4 50 0m-30 7h24M260 13q31-6 78 0m-22 7h24M10 57q16-4 35-2m291-4h24m-25 13q19-6 61-3M5 188l51 1m235 41q22-7 93-5M19 218h42m-41 9h17" fill="none" stroke="#c68951" opacity=".42" stroke-width="2.4" stroke-linecap="round"/>
+  <g class="day" fill="#fff4ca" opacity=".43" transform="skewX(-26)">
+    <path d="M118 0h68v51h-68zM195 0h71v51h-71zM108 59h75v61h-75zM195 59h71v61h-71z"/>
+  </g>
+  <g transform="translate(195 136)">
+    <ellipse cy="7" rx="186" ry="84" fill="#996232" opacity=".3"/>
+    <ellipse cy="3" rx="183" ry="83" fill="#658968" stroke="#7d7850" stroke-width="2"/>
+    <ellipse rx="183" ry="82" fill="url(#mat)" stroke="#6e9c78" stroke-width="2"/>
+    <ellipse rx="178" ry="78" fill="none" stroke="#d3e3b1" stroke-width="2" stroke-dasharray="4 4"/>
+    <ellipse rx="170" ry="72" fill="none" stroke="#f3ebbd" stroke-width="4"/>
+    <ellipse rx="163" ry="67" fill="none" stroke="#82af8b" stroke-width="2"/>
+    <path d="M-142-3q13-3 21 0m64 48q23 5 48 2m112-68h16M49 45l19-2m57-39 12-3" fill="none" stroke="#d2e4b4" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+    <use href="#flower" x="-117" y="20"/><use href="#flower" x="130" y="-17"/><use href="#flower" x="7" y="49"/>
+    <use href="#spark" x="-97" y="31"/><use href="#spark" x="131" y="7"/><use href="#spark" x="74" y="42"/>
+    <use href="#spark" x="-68" y="-42"/><use href="#spark" x="-140" y="3"/>
+  </g>
+  <style>@media(prefers-color-scheme:dark){.day{display:none}}</style>
+</svg>

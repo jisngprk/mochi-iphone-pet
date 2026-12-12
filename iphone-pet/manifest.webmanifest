@@ -1,0 +1,14 @@
+{
+  "id": "/iphone-pet/",
+  "name": "Mochi",
+  "short_name": "Mochi",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "background_color": "#fff0d4",
+  "theme_color": "#fff0d4",
+  "icons": [
+    { "src": "./icons/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "./icons/icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}

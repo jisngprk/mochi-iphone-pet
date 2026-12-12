@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 328" preserveAspectRatio="none">
+  <style>
+    .night{display:none}
+    @media(min-aspect-ratio:17/10){
+      .arch{transform:translateX(52.65px) scaleX(.73)}
+      .plant{transform:scaleX(.82)}
+      .candle{transform:translateX(70.2px) scaleX(.82)}
+    }
+    @media(prefers-color-scheme:dark){
+      .day{display:none}.night{display:inline}
+      .glass{fill:url(#nightSky)}.hills{opacity:.36}.wood{filter:brightness(.58)}
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#87cfe6"/><stop offset=".58" stop-color="#c5eaf0"/><stop offset="1" stop-color="#fff2c7"/>
+    </linearGradient>
+    <linearGradient id="nightSky" x2="0" y2="1">
+      <stop stop-color="#27335c"/><stop offset=".67" stop-color="#526397"/><stop offset="1" stop-color="#be91a0"/>
+    </linearGradient>
+    <linearGradient id="wood" x2="0.12" y2="1">
+      <stop stop-color="#edb476"/><stop offset=".5" stop-color="#dba269"/><stop offset="1" stop-color="#ca8b59"/>
+    </linearGradient>
+    <linearGradient id="linen" x2="1" y2=".2">
+      <stop stop-color="#dc9c7b"/><stop offset=".31" stop-color="#ffd3a5"/><stop offset=".55" stop-color="#ffddb8"/><stop offset="1" stop-color="#edaf83"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fff9b8" stop-opacity=".86"/><stop offset="1" stop-color="#fff7bb" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="glass"><path d="M92 227V117a103 103 0 0 1 206 0v110z"/></clipPath>
+    <g id="cloud" fill="#fffefa">
+      <path d="M0 27c2-7 11-11 17-9C19-1 45-4 51 12c9-8 23-2 24 8 9-3 17 2 18 7z"/>
+      <path d="M10 32h26m9 0h9" stroke="#fffefa" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="tree">
+      <path d="M0 6v49" stroke="#a8905a" stroke-width="3"/>
+      <path d="M-12 35C-25 25-10-6 0-6S24 28 11 36Q0 41-12 35Z" fill="#8cba7a"/>
+      <path d="M-13 29C-18 17-8-6 0-6q10 1 12 22Q3 5-13 29Z" fill="#add185"/>
+      <path d="M-5 31l5 6 6-8M0 22v20" fill="none" stroke="#719f68" stroke-linecap="round" stroke-width="1.6"/>
+    </g>
+    <g id="curtain">
+      <path d="M80 61q2 75-12 107l-6 66q16 6 30 1 10 4 22 2l-17-69q24-32 34-107Z" fill="#8c4c32" opacity=".12"/>
+      <path d="M72 57q2 72-9 108l-8 64q12 6 26 2 10 5 24 1l-15-66q27-49 34-109Z" fill="url(#linen)" stroke="#c98662" stroke-width="2.1" stroke-linejoin="round"/>
+      <path d="M80 61q7 43-5 96l-10 72 9 2 8-63q20-44 21-107Z" fill="#fff2cf" opacity=".62"/>
+      <path d="M96 66q1 30-13 90M117 66q-8 41-29 90m-2 18 8 55m-14-55-1 53" fill="none" stroke="#d48c67" stroke-width="2" opacity=".62"/>
+      <path d="M61 157q17 4 32 0l-2 11q-16 4-30-1Z" fill="#f7d68f" stroke="#b37a4e" stroke-width="2"/>
+      <path d="M58 163v16" stroke="#b97941" stroke-width="2"/><path d="M53 186l3-10q2-3 4 0l3 10Z" fill="#d8a056"/>
+      <path d="M74 64v-9q0-9 6-9t6 9v9m8 0v-9q0-9 6-9t6 9v9m6-1v-8q0-9 6-9t6 9v7" fill="none" stroke="#eaa176" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g id="leaf">
+      <path d="M0 0C-16-14-13-38-1-48 16-36 18-15 0 0Z" fill="#638e67" stroke="#517a58" stroke-width="1.6"/>
+      <path d="M1-3Q4-28-1-47C-14-31-12-16 1-3" fill="#8eae6b"/>
+      <path d="M0 2Q1-20-1-36" fill="none" stroke="#547b57" stroke-width="1.5"/>
+    </g>
+    <g id="star" fill="#fff3c0"><path d="M0-5Q0 0 4 0 0 0 0 5 0 0-4 0 0 0 0-5"/></g>
+    <g id="book"><rect width="36" height="9" rx="3" fill="currentColor"/><path d="M4 4.5h30" stroke="#ffedcf" stroke-width="4"/></g>
+  </defs>
+  <!-- The arch and its view -->
+  <g class="arch">
+  <path d="M78 251V121a117 117 0 0 1 234 0v130z" fill="#985333" opacity=".11"/>
+  <path class="wood" d="M79 230V118a116 116 0 0 1 232 0v112z" fill="url(#wood)" stroke="#ae734c" stroke-width="2.4"/>
+  <path class="wood" d="M86 227V118a109 109 0 0 1 218 0v109z" fill="#fff0c8" stroke="#bf8154" stroke-width="2"/>
+  <g clip-path="url(#glass)">
+    <rect class="glass" x="92" y="14" width="206" height="220" fill="url(#sky)"/>
+    <g class="day">
+      <circle cx="238" cy="75" r="66" fill="url(#glow)"/>
+      <circle cx="238" cy="75" r="19" fill="#ffdb79" stroke="#fff4b4" stroke-width="4"/>
+      <g stroke="#fff6ca" stroke-width="3" stroke-linecap="round">
+        <path d="M238 43v5m0 54v6m-32-33h5m54 0h5M216 53l4 4m36 36 4 4m-44 0 4-4m36-36 4-4"/>
+      </g>
+      <use href="#cloud" transform="translate(87 70) scale(.92)"/>
+      <use href="#cloud" transform="translate(188 89) scale(.56)"/>
+      <use href="#cloud" transform="translate(246 110) scale(.86)"/>
+      <path d="M147 57q5-2 8 3 2-6 7-6M165 70q4-2 7 2 1-5 6-5" stroke="#6398a7" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+    </g>
+    <g class="night">
+      <circle cx="232" cy="76" r="60" fill="url(#glow)" opacity=".3"/>
+      <path d="M237 52a22 22 0 1 0 16 35q-31 3-16-35Z" fill="#ffedaf"/>
+      <use href="#star" x="167" y="57"/><use href="#star" x="147" y="87"/><use href="#star" x="259" y="108"/>
+      <use href="#star" x="219" y="39"/><use href="#star" x="135" y="125"/><use href="#star" x="208" y="94"/>
+      <path d="M121 89h1m8-23h1m42 46h1m-9-77h1m46 25h1m54 22h1m-41 36h1" stroke="#fffdeb" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g class="hills">
+      <path d="M88 161Q114 129 141 132T219 161Q276 129 313 140V234H88" fill="#a7c9a2"/>
+      <path d="M70 175Q137 139 193 167 249 118 309 151V232H70" fill="#c5d98d"/>
+      <path d="M70 202Q163 140 235 181T306 193V234H70" fill="#9ec773"/>
+      <use href="#tree" transform="translate(127 139) scale(1.05)"/>
+      <use href="#tree" transform="translate(149 155) scale(.74)"/>
+      <use href="#tree" transform="translate(265 145) scale(.85)"/>
+      <path d="M215 173v-19l14-11 15 12v18Z" fill="#ffefce"/>
+      <path d="m211 156 18-15 19 15" stroke="#db8551" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <path d="M225 173v-11q4-4 8 0v11" fill="#a66b44"/>
+      <path d="M90 219Q237 153 303 169V228H90" fill="#85af6a"/>
+      <path d="M99 235v-37q18-15 30 4 14-22 30-6 16-9 28 10 13-15 24-7 5-20 24-13 4-11 21-8 9-16 44-13v70Z" fill="#6d9c5e"/>
+      <path d="M135 210h1m12-4h1m1 10h1m15-10h1m72-9h1m8 5h1m10-12h1m7 8h1" stroke="#ffdd81" stroke-width="4.6" stroke-linecap="round"/>
+    </g>
+    <path class="day" d="M48 184 181 0h19L65 193Zm23 16L213 0h7L78 205Zm130 29L328 45v51l-94 133Z" fill="#fff" opacity=".17"/>
+    <path class="wood" d="M195 14v215M90 122h210" stroke="#ad7352" stroke-width="11"/>
+    <path class="wood" d="M195 13v216M90 121h210" stroke="#ffe4b3" stroke-width="7"/>
+  </g>
+  <g class="wood">
+    <rect x="65" y="229" width="260" height="15" rx="5" fill="#c88452" stroke="#aa7049" stroke-width="2"/>
+    <rect x="61" y="225" width="268" height="10" rx="5" fill="#ffcf8c" stroke="#b27750" stroke-width="2"/>
+    <path d="M67 228h251" stroke="#ffe8b7" stroke-width="3" stroke-linecap="round"/>
+    <path d="M62 51h68m130 0h68" stroke="#956141" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="60" cy="51" r="6.5" fill="#bd794e"/><circle cx="330" cy="51" r="6.5" fill="#bd794e"/>
+    <use href="#curtain"/><use href="#curtain" transform="translate(390) scale(-1 1)"/>
+    <!-- A tiny potted succulent -->
+    <g transform="translate(251 204)">
+      <use href="#leaf" transform="rotate(-48) scale(.52 .43)"/><use href="#leaf" transform="rotate(42) scale(.58 .42)"/>
+      <use href="#leaf" transform="scale(.56 .5)"/>
+      <path d="M-14-1H14L10 19Q0 23-10 19Z" fill="#fff4cf" stroke="#ae8259" stroke-width="2"/>
+      <path d="M-10 6L-5 9 0 6 5 9 10 6" stroke="#d39966" fill="none" stroke-width="2"/>
+    </g>
+  </g>
+  </g>
+  <g class="wood">
+    <!-- Pressed flower in a small wood frame -->
+    <g transform="translate(14 68) rotate(-5 20 28)">
+      <path d="M4 5 20-12 36 5" stroke="#bf9165" fill="none" stroke-width="1.5"/>
+      <circle cx="20" cy="-12" r="2.7" fill="#b27c4f"/>
+      <rect y="3" width="42" height="55" rx="4" fill="#c89865" opacity=".35"/>
+      <rect width="42" height="55" rx="4" stroke="#b67e50" fill="#eeb778" stroke-width="2"/>
+      <rect x="5" y="5" width="32" height="45" rx="2" fill="#fff6d7"/>
+      <path d="M21 41V22m0 13q-7 0-10-7 7-1 10 7m0 4q3-10 10-8-3 7-10 8" stroke="#7ea366" stroke-width="1.6" fill="#96b169"/>
+      <path d="M11 21q2-14 10-5 7-10 10 5-10 14-20 0" fill="#e99376"/>
+    </g>
+    <g transform="translate(352 0)">
+      <path d="M0-2v77M-13 89v14m26-14v19M0 95v31" stroke="#ac8560" stroke-width="1.7" fill="none"/>
+      <circle cy="71" r="4" fill="#bb7854"/>
+      <path d="M-19 89q19-28 38 0-19 6-38 0" stroke="#ad7549" stroke-width="2" fill="#f7c36b"/>
+      <circle cx="-13" cy="105" r="4" fill="#7aa090"/><circle cx="13" cy="108" r="4" fill="#de896a"/>
+      <path d="M-8 121q-3 14 3 20l6-4 6 2-2-20Z" fill="#87b0aa"/>
+    </g>
+  </g>
+  <path d="M0 275H390V310H0Z" fill="#bf8055" opacity=".17"/>
+  <g class="wood">
+    <path d="M0 280H390V310H0Z" fill="#ddaa78"/>
+    <path d="M0 281H390M0 305H390" stroke="#be865b" stroke-width="3"/>
+    <path d="M0 285H390M0 300H390" stroke="#f6cb94" stroke-width="3"/>
+    <!-- Floor plant -->
+    <g class="plant">
+    <ellipse cx="33" cy="320" rx="47" ry="7" fill="#a56743" opacity=".3"/>
+    <g transform="translate(30 261)">
+      <path d="M0 10Q-12-55-5-80M-2 5Q-2-32 25-57M-2 3Q-12-27-41-39M0-18l38-15" stroke="#597a43" stroke-width="3.2" fill="none"/>
+      <use href="#leaf" transform="translate(-4 -68) rotate(-16) scale(1.18 1)"/>
+      <use href="#leaf" transform="translate(-6 -45) rotate(-49) scale(1.36 1.04)"/>
+      <use href="#leaf" transform="translate(15 -45) rotate(30) scale(1.23)"/>
+      <use href="#leaf" transform="translate(11 -21) rotate(59) scale(1.37 1.12)"/>
+      <use href="#leaf" transform="translate(-7 -7) rotate(-66) scale(1.42 1.11)"/>
+      <use href="#leaf" transform="translate(-1 8) rotate(13) scale(1.07 1.2)"/>
+      <use href="#leaf" transform="translate(6 5) rotate(72) scale(1.18 .92)"/>
+      <path d="M-30 7H30L24 51Q0 61-24 51Z" fill="#d58059" stroke="#ab6349" stroke-width="2"/>
+      <path d="M1 10H28L22 50Q15 56-10 54Q3 46 1 10" fill="#ee9f68"/>
+      <rect x="-33" y="1" width="66" height="14" rx="5" stroke="#ab6349" stroke-width="2" fill="#f0a36e"/>
+      <path d="M-24 22Q0 31 24 22M-22 30Q0 39 22 30" fill="none" stroke="#ffd4a1" stroke-width="3"/>
+    </g>
+    </g>
+    <!-- Books and a candle on a low stool -->
+    <g class="candle">
+    <g transform="translate(323 248)">
+      <ellipse cx="41" cy="70" rx="49" ry="7" fill="#a56743" opacity=".23"/>
+      <path d="M12 10h12l-6 57H7Zm42 0h12l5 57H60ZM20 43h39v7H19Z" fill="#c48953" stroke="#9c6845" stroke-width="2"/>
+      <rect x="2" width="80" height="14" rx="6" fill="#dea162" stroke="#9e6542" stroke-width="2"/>
+      <path d="M7 4h68" stroke="#ffcb8b" stroke-width="3" stroke-linecap="round"/>
+      <use href="#book" color="#779794" transform="translate(9 -9) scale(1.15 1)"/>
+      <use href="#book" color="#d87756" transform="translate(13 -18)"/>
+      <use href="#book" color="#eeb34d" transform="translate(10 -27) scale(.96 1)"/>
+      <path d="M20-49h18v17q-8 7-18 0Z" fill="#fff6cb" stroke="#bc875a" stroke-width="1.7"/>
+      <path d="M29-46v-8" stroke="#8c573d" stroke-width="2"/>
+      <path d="M29-51q-8-5 0-14 8 10 0 14" fill="#ffa04a"/>
+    </g>
+    </g>
+  </g>
+</svg>
