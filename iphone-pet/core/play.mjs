@@ -30,11 +30,11 @@ export function createPlay({ Loop, Toy, pick, motion, now, id, commit, onPlay })
     }
   }
 
-  function cancel() {
+  function cancel(keepTravel = false) {
     request = token = flight = null
     idleDelay = 12
     if (toy && loop.state !== 'idle') build(toy.def, toy.x, toy)
-    motion.stop()
+    if (!keepTravel || !motion.isMoving()) motion.stop()
   }
 
   function select(def, x) {
@@ -94,8 +94,14 @@ export function createPlay({ Loop, Toy, pick, motion, now, id, commit, onPlay })
     }
     idleDelay = Math.max(0, idleDelay - dt)
     if (idleDelay > 0 || (!energy01 && loop.state === 'idle' && !request)) return
+    // The desktop loop permits play within 30px of the toy. Finish the
+    // approach and sit down first, including when retargeted mid-stride.
+    if (loop.state === 'approach' && motion.isMoving()) return
     loop.tick(dt, { nowMs: activeMs, energy01, petX: motion.center, mover: motion,
-      rig: { setAction: (action, duration) => motion.pose(action, duration, 'playful') } })
+      rig: { setAction(action, duration) {
+        const play = action === 'run' ? 'bounce' : action === 'walk' ? 'wave' : action
+        motion.pose(play, duration, 'playful')
+      } } })
   }
 
   function position(height) {

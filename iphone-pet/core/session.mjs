@@ -52,10 +52,10 @@ export function createSession({ db, brain, items, petStateFactory, motion, now, 
   }
   configure(true)
 
-  function interrupt() {
+  function interrupt(keepTravel = false) {
     nap = null
     busyUntil = 0
-    play.cancel()
+    play.cancel(keepTravel)
     lastInput = activeSec
   }
 
@@ -82,7 +82,7 @@ export function createSession({ db, brain, items, petStateFactory, motion, now, 
       notify('awake')
       return
     }
-    interrupt()
+    interrupt(type === 'move')
     if (type === 'nap') {
       nap = { id: id(), due: activeSec + 8 }
       motion.pose('sleep', 0, 'sleepy')
@@ -128,7 +128,7 @@ export function createSession({ db, brain, items, petStateFactory, motion, now, 
     if (!nap && activeSec >= busyUntil &&
         (!db.prefs.reduceMotion || play.busy || motion.isMoving())) {
       play.tick(dt, model.energy / 100)
-      motion.update(dt, play.phase, model.energy / 100, activeSec, activeSec - lastInput)
+      motion.update(dt, play.phase, model.energy / 100, activeSec, activeSec - lastInput, db.prefs.reduceMotion)
     }
     if (activeSec - lastFlush >= 15) flush()
   }

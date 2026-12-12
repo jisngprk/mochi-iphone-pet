@@ -60,8 +60,8 @@ button:not(:disabled):active { filter: brightness(.95) }
   position: relative; min-width: 0; overflow: hidden;
 }
 .room, .floor { position: absolute; left: 0; right: 0; pointer-events: none; background-size: 100% 100% }
-.room { background-image: url("./assets/room.svg"); bottom: 38%; top: calc(10% + var(--top) * .67) }
-.floor { background-image: url("./assets/floor.svg"); top: 58%; bottom: 0 }
+.room { background-image: url("./assets/room.svg"); filter: saturate(.66) contrast(.85) brightness(1.07); opacity: .81; bottom: 38%; top: calc(10% + var(--top) * .67) }
+.floor { background-image: url("./assets/floor.svg"); filter: saturate(.74) contrast(.89) brightness(1.045); top: 58%; bottom: 0 }
 header {
   display: flex; justify-content: space-between; align-items: center;
   position: absolute; top: calc(var(--top) + 12px);
@@ -112,6 +112,13 @@ header {
   width: 125%; height: 125%;
 }
 #stage[data-art=layers] #bubble { bottom: calc(var(--feet) + var(--pet-size) + 18px) }
+#stage[data-art=layers].compact #bubble {
+  bottom: calc(var(--feet) + var(--pet-size) + 10px);
+  padding-block: 6px; font-size: .81rem;
+}
+#stage.compact + #notices { top: calc(var(--top) + 62px) }
+#stage.compact + #notices > * { padding-block: 1px }
+#stage.notice-overlap #bubble { visibility: hidden }
 #stage[data-art=layers] #spark { bottom: calc(var(--feet) + var(--pet-size) * .87); z-index: 1 }
 #stage[data-art=layers] #meal-art { width: 62px; height: 62px; left: -31px }
 #pet-svg { display: block; position: absolute; width: 100%; height: auto; bottom: 0; overflow: visible }
@@ -363,7 +370,8 @@ footer button { padding-inline: 6px; gap: 6px; font-size: .9rem; font-weight: 75
     background-image: radial-gradient(ellipse at 50% 40%, #69597b66 10%, transparent 75%),
       repeating-linear-gradient(90deg,transparent 0 12px, #d3add40d 12px 23px);
   }
-  .floor { filter: brightness(.6) saturate(.64) }
+  .room { filter: saturate(.58) contrast(.81); opacity: .74 }
+  .floor { filter: contrast(.86) brightness(.63) saturate(.52) }
   #feed { --face: #644b36; --edge: #99724d }
   #stroke { --face: #663e46; --edge: #92585e }
   #play { --face: #30574b; --edge: #557e70 }

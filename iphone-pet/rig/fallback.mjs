@@ -1,12 +1,29 @@
-import { PART_IDS } from './pet-parts.mjs'
+// The legacy SVG has its own DOM contract. Its animation handles and
+// anatomical data attributes are independent of the raster asset inventory.
+export const SVG_IDS = Object.freeze([
+  'shadow','tail','tailCat','tailDog','tailRabbit','body','belly','mark1','mark2','mark3',
+  'legFL','legFR','legBL','legBR','head','earCat','earDog','earRabbit','eyeL','eyeR',
+  'pupilL','pupilR','nose','mouth','whiskers','blush','costumeHead','costumeNeck',
+  'costumeBody','costumeHeadFill','costumeNeckFill','costumeBodyFill'
+])
+export const SVG_PARTS = Object.freeze([
+  'shadow','tailBase','tailMid','tailTip','tailCream','body','belly','neck','chest',
+  'stripeL','stripeM','stripeR','head','tuft','muzzle','nose','mouthClosed','mouthOpen',
+  'tongue','costumeHead','costumeBody','costumeNeck',
+  ...['L','R'].flatMap(s => ['haunch','hindPaw','frontLeg','frontPaw','earOuter',
+    'earInner','earTuft','cheek','brow','sclera','iris','pupil','glint','reflection',
+    'upperLid','lowerLid','closed','blush','whiskers'].map(id => id+s))
+])
 
 // Side view. Keep the 32 compatibility IDs for the older rig and use its
 // colours, clothes and gait. Override combined ears, rigid tail and face.
 export function bindFallback(svg) {
   const all = Array.from(svg.querySelectorAll('[data-part]'))
   const parts = new Map(all.map(el => [el.dataset.part, el]))
-  if (all.length !== PART_IDS.length || PART_IDS.some(id => !parts.has(id))) throw new Error('invalid-art')
-  const ids = Object.fromEntries(Array.from(svg.querySelectorAll('[id]'), el => [el.id, el]))
+  if (all.length !== SVG_PARTS.length || SVG_PARTS.some(id => !parts.has(id))) throw new Error('invalid-art')
+  const handles = Array.from(svg.querySelectorAll('[id]'))
+  const ids = Object.fromEntries(handles.map(el => [el.id, el]))
+  if (handles.length !== SVG_IDS.length || SVG_IDS.some(id => !ids[id])) throw new Error('invalid-art')
   const closed = svg.querySelector('[data-closed]')
   const transform = (id, value) => parts.get(id).setAttribute('transform', value)
   const turn = (id, angle) => transform(id, 'rotate(' + angle + ' ' + parts.get(id).dataset.pivot + ')')

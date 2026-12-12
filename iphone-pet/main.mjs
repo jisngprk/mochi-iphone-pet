@@ -13,6 +13,7 @@ import { ambientEvent, createStage, loadPet, measure } from './ui/stage.mjs'
 import { createSheets } from './ui/sheets.mjs'
 import { diagnostics } from './ui/diagnostics.mjs'
 import { CatMotion } from './rig/partRig.mjs'
+import { SVG_IDS } from './rig/fallback.mjs'
 
 const $ = id => document.getElementById(id)
 const lang = /^ja(-|$)/i.test(navigator.language) ? 'ja' : 'en'
@@ -27,7 +28,7 @@ async function boot() {
   const stage = $('stage'), pet = $('pet'), toy = $('toy')
   const art = await loadPet()
   const rig = new legacy.Rig(art.svg)
-  if (art.svg && Object.keys(rig.parts).length !== 32) throw new Error('invalid-art')
+  if (art.svg && SVG_IDS.some(id => !rig.parts[id])) throw new Error('invalid-art')
   const animation = new CatMotion(legacy.Chain)
   const size = measure(stage)
   const motion = createMotion(legacy, rig, size, ambientEvent)
@@ -95,6 +96,7 @@ async function boot() {
   function render(dt) {
     const params = rig.update(dt)
     const input = view.attention()
+    input.travel = motion.takeFrame(dt)
     art.draw(animation.step(dt, params, input), rig.costume)
     view.draw()
   }

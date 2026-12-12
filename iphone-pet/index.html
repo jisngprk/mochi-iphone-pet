@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-release="2026.12.12.3">
+<html lang="en" data-release="2026.12.12.4">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -14,6 +14,12 @@
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
   <link rel="icon" href="./icons/icon-192.png" type="image/png">
   <link rel="stylesheet" href="./mobile.css">
+  <link rel="modulepreload" href="../shared/bezier.js">
+  <link rel="modulepreload" href="./rig/ffd.mjs">
+  <link rel="modulepreload" href="./rig/surfaces.mjs">
+  <link rel="modulepreload" href="./rig/gait.mjs">
+  <link rel="modulepreload" href="./rig/walk.mjs">
+  <link rel="preload" as="fetch" href="./assets/cat-v2/manifest.json" crossorigin="anonymous">
 </head>
 <body>
   <div id="boot" role="status">

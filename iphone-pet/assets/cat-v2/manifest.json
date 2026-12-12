@@ -1,0 +1,2850 @@
+{
+  "version": 2,
+  "kind": "cat",
+  "canvas": [
+    2048,
+    2048
+  ],
+  "textureScale": 0.5,
+  "coordinates": "2K top left, +y down, bbox [x,y,w,h], L/R in screen order",
+  "plates": {
+    "master": "d842e52e94e92c9106a3d561f23a2681fe79123710d1166ead71ca32deabc246",
+    "walk": "9702fe196f7a4b89a4fe7411717055befbcb58c53c44cdecb91c833ffb0978ca",
+    "head-base": "35259a9f062d0d8154d9531172031b1104929b5cd21c94d281234e4298b7ac60",
+    "seated-body": "d47820ef1da5d01132f576bb632f43d03e818a3002297763c1750d6e433839c7",
+    "walk-body": "78fadf4514c8856bf977add7cc3933870faeedd1b9092c3188b0169bf244bae0",
+    "expression": "ca8b8985915672ca849f404fcca02d6f1a92d29c47ab12529df7964e40ff005d"
+  },
+  "parts": [
+    {
+      "id": "shadow",
+      "group": "body",
+      "source": "local",
+      "sources": [
+        "local"
+      ],
+      "pose": "both",
+      "parent": null,
+      "pivot": [
+        1024,
+        1921
+      ],
+      "bbox": [
+        352,
+        1756,
+        1360,
+        290
+      ],
+      "file": "parts/shadow.png",
+      "sha256": "7629e4bebdbf6c16ca9ec3d8d17a47923a9d3afd75afcbcdb9a417b0899aefd6",
+      "z": 0,
+      "neutral": false
+    },
+    {
+      "id": "tailBase",
+      "group": "limbs",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "seated",
+      "parent": "haunchR",
+      "pivot": [
+        1371,
+        1650
+      ],
+      "bbox": [
+        1278,
+        1398,
+        426,
+        348
+      ],
+      "file": "parts/tailBase.png",
+      "sha256": "396543505ac8e1553b1de781f5eaebbe06a814d0cd19295aff6850bc5bdc7d4b",
+      "z": 1,
+      "neutral": true
+    },
+    {
+      "id": "tailMid",
+      "group": "limbs",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "seated",
+      "parent": "tailBase",
+      "pivot": [
+        1585,
+        1482
+      ],
+      "bbox": [
+        1462,
+        1106,
+        264,
+        466
+      ],
+      "file": "parts/tailMid.png",
+      "sha256": "c470b154ab73887e99fbda63efcbf904850ea82c079001a3fd2508ec6b8cf68b",
+      "z": 2,
+      "neutral": true
+    },
+    {
+      "id": "tailTip",
+      "group": "limbs",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "seated",
+      "parent": "tailMid",
+      "pivot": [
+        1564,
+        1181
+      ],
+      "bbox": [
+        1412,
+        866,
+        256,
+        386
+      ],
+      "file": "parts/tailTip.png",
+      "sha256": "5a5477ca44445b87f1431fcf56d071b68cab981b6d0a3e9f13ff501cf79dd2e1",
+      "z": 3,
+      "neutral": true
+    },
+    {
+      "id": "tailCream",
+      "group": "limbs",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "seated",
+      "parent": "tailTip",
+      "pivot": [
+        1552,
+        904
+      ],
+      "bbox": [
+        1412,
+        676,
+        336,
+        354
+      ],
+      "file": "parts/tailCream.png",
+      "sha256": "552c71b9ebdd160c9c6220c15185365ea0ed2703ab0fa9c0f68162e7eeac6e15",
+      "z": 4,
+      "neutral": true
+    },
+    {
+      "id": "haunchL",
+      "group": "body",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "seated",
+      "parent": "body",
+      "pivot": [
+        808,
+        1478
+      ],
+      "bbox": [
+        564,
+        1154,
+        346,
+        678
+      ],
+      "file": "parts/haunchL.png",
+      "sha256": "0eade87cf979460cff3b3692c016fea1ce9cff82435b144e06e2005551a635a8",
+      "z": 5,
+      "neutral": true
+    },
+    {
+      "id": "hindPawL",
+      "group": "body",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "seated",
+      "parent": "haunchL",
+      "pivot": [
+        756,
+        1784
+      ],
+      "bbox": [
+        626,
+        1744,
+        246,
+        164
+      ],
+      "file": "parts/hindPawL.png",
+      "sha256": "4069feb601fc917d784b3772a71b56ff03b4889a8b384b204f6f7ec8a84da4b7",
+      "z": 6,
+      "neutral": true
+    },
+    {
+      "id": "haunchR",
+      "group": "body",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "seated",
+      "parent": "body",
+      "pivot": [
+        1230,
+        1478
+      ],
+      "bbox": [
+        1124,
+        1158,
+        354,
+        672
+      ],
+      "file": "parts/haunchR.png",
+      "sha256": "22eed810b88318bb4cd092698a40893af8a6f806cfb27737d99135fb37201f23",
+      "z": 7,
+      "neutral": true
+    },
+    {
+      "id": "hindPawR",
+      "group": "body",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "seated",
+      "parent": "haunchR",
+      "pivot": [
+        1290,
+        1784
+      ],
+      "bbox": [
+        1178,
+        1744,
+        248,
+        164
+      ],
+      "file": "parts/hindPawR.png",
+      "sha256": "45acc55b7042ffedfd11a16fa1aba3eb5d0219e79f9ae9f2e8e5789135dc3bbc",
+      "z": 8,
+      "neutral": true
+    },
+    {
+      "id": "body",
+      "group": "body",
+      "source": "master",
+      "sources": [
+        "master",
+        "seated-body"
+      ],
+      "pose": "seated",
+      "parent": null,
+      "pivot": [
+        1022,
+        1684
+      ],
+      "bbox": [
+        674,
+        774,
+        680,
+        1066
+      ],
+      "file": "parts/body.png",
+      "sha256": "97c3b26bc7af8b24c94de70dd5fcfaa9b28e0aa39b2e2ec8d3b3a8d8b3b0890e",
+      "z": 9,
+      "neutral": true
+    },
+    {
+      "id": "belly",
+      "group": "body",
+      "source": "master",
+      "sources": [
+        "master",
+        "seated-body"
+      ],
+      "pose": "seated",
+      "parent": "body",
+      "pivot": [
+        1022,
+        1621
+      ],
+      "bbox": [
+        696,
+        956,
+        636,
+        884
+      ],
+      "file": "parts/belly.png",
+      "sha256": "a89a994db846d4a2c8f4c3a2c7d448ddc9b06c7b84a10566472cc02af11a1988",
+      "z": 10,
+      "neutral": true
+    },
+    {
+      "id": "neck",
+      "group": "body",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "seated",
+      "parent": "body",
+      "pivot": [
+        1004,
+        864
+      ],
+      "bbox": [
+        736,
+        666,
+        556,
+        278
+      ],
+      "file": "parts/neck.png",
+      "sha256": "72f6f45f15ef47e13817c032e9f18cdb023baf4f1ba2b875e41d3343ff6772ee",
+      "z": 11,
+      "neutral": true
+    },
+    {
+      "id": "frontLegL",
+      "group": "limbs",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "seated",
+      "parent": "body",
+      "pivot": [
+        816,
+        1179
+      ],
+      "bbox": [
+        684,
+        1004,
+        338,
+        864
+      ],
+      "file": "parts/frontLegL.png",
+      "sha256": "d852161a06f5cf9b277c91ab8935098bf0e19b617121c03a872b6e3f84dc10bb",
+      "z": 12,
+      "neutral": true
+    },
+    {
+      "id": "frontPawL",
+      "group": "limbs",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "seated",
+      "parent": "frontLegL",
+      "pivot": [
+        917,
+        1812
+      ],
+      "bbox": [
+        756,
+        1752,
+        266,
+        228
+      ],
+      "file": "parts/frontPawL.png",
+      "sha256": "44f9a5120c999bc908dfb7f9c48b7bd0d0ddf353468cce38fa81de04ff4386a1",
+      "z": 13,
+      "neutral": true
+    },
+    {
+      "id": "frontLegR",
+      "group": "limbs",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "seated",
+      "parent": "body",
+      "pivot": [
+        1232,
+        1170
+      ],
+      "bbox": [
+        1026,
+        1004,
+        324,
+        864
+      ],
+      "file": "parts/frontLegR.png",
+      "sha256": "1c17064651032c8f2714421b96b18d876ea1186d91d664ff8a92f28aff7f8e28",
+      "z": 14,
+      "neutral": true
+    },
+    {
+      "id": "frontPawR",
+      "group": "limbs",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "seated",
+      "parent": "frontLegR",
+      "pivot": [
+        1129,
+        1813
+      ],
+      "bbox": [
+        1026,
+        1754,
+        268,
+        228
+      ],
+      "file": "parts/frontPawR.png",
+      "sha256": "4488ba00b877e598da75599ce88cf9b16810fe9555511998858b2ed5996a13d8",
+      "z": 15,
+      "neutral": true
+    },
+    {
+      "id": "chest",
+      "group": "body",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "seated",
+      "parent": "body",
+      "pivot": [
+        1005,
+        1037
+      ],
+      "bbox": [
+        756,
+        848,
+        524,
+        670
+      ],
+      "file": "parts/chest.png",
+      "sha256": "45bbb4dbf2c9cc7406f6c3921dbe0181e0a9f88761e8225b135f6d879a6065da",
+      "z": 16,
+      "neutral": true
+    },
+    {
+      "id": "costumeBody",
+      "group": "body",
+      "source": "local",
+      "sources": [
+        "local"
+      ],
+      "pose": "seated",
+      "parent": "body",
+      "pivot": [
+        1014,
+        1153
+      ],
+      "bbox": [
+        734,
+        890,
+        566,
+        556
+      ],
+      "file": "parts/costumeBody.png",
+      "sha256": "9c8823ab7f96e62dfe715b5c4aea7613daa431d8b295db77b2c3b87c0b6cf7ce",
+      "z": 17,
+      "neutral": false
+    },
+    {
+      "id": "walkTail",
+      "group": "limbs",
+      "source": "walk",
+      "sources": [
+        "walk"
+      ],
+      "pose": "walk",
+      "parent": "walkBody",
+      "pivot": [
+        610,
+        960
+      ],
+      "bbox": [
+        40,
+        770,
+        652,
+        560
+      ],
+      "file": "parts/walkTail.png",
+      "sha256": "6423f5c0b61b3dbc67820e9cb4639edbff65cf5385bccbaaee1b54c45c126f99",
+      "z": 18,
+      "neutral": true
+    },
+    {
+      "id": "walkHindFarUpper",
+      "group": "limbs",
+      "source": "walk",
+      "sources": [
+        "walk"
+      ],
+      "pose": "walk",
+      "parent": "walkBody",
+      "pivot": [
+        1014,
+        969
+      ],
+      "bbox": [
+        820,
+        866,
+        348,
+        462
+      ],
+      "file": "parts/walkHindFarUpper.png",
+      "sha256": "bf3377c13a121d881e88b5e8679679dc2e1bb67c6b414fd7d118f817d099de19",
+      "z": 19,
+      "neutral": true
+    },
+    {
+      "id": "walkHindFarLower",
+      "group": "limbs",
+      "source": "walk",
+      "sources": [
+        "walk"
+      ],
+      "pose": "walk",
+      "parent": "walkHindFarUpper",
+      "pivot": [
+        996,
+        1232
+      ],
+      "bbox": [
+        806,
+        1138,
+        334,
+        388
+      ],
+      "file": "parts/walkHindFarLower.png",
+      "sha256": "9b3ad39bdd99370b3539001e6586fdbee988860e77270f963ae03f40b9b0cb09",
+      "z": 20,
+      "neutral": true
+    },
+    {
+      "id": "walkHindFarPaw",
+      "group": "limbs",
+      "source": "walk",
+      "sources": [
+        "walk"
+      ],
+      "pose": "walk",
+      "parent": "walkHindFarLower",
+      "pivot": [
+        910,
+        1463
+      ],
+      "bbox": [
+        806,
+        1402,
+        374,
+        350
+      ],
+      "file": "parts/walkHindFarPaw.png",
+      "sha256": "d4357e7425cd93c31ada36984cb7341a6e4cf5e246ab5e8b5202317aaa329581",
+      "z": 21,
+      "neutral": true
+    },
+    {
+      "id": "walkFrontFarUpper",
+      "group": "limbs",
+      "source": "walk",
+      "sources": [
+        "walk"
+      ],
+      "pose": "walk",
+      "parent": "walkBody",
+      "pivot": [
+        1447,
+        993
+      ],
+      "bbox": [
+        1272,
+        864,
+        316,
+        558
+      ],
+      "file": "parts/walkFrontFarUpper.png",
+      "sha256": "108338970a689070b9b5d1390162ab7c9e7dc00f77d197bcfa7014a402fd3bcd",
+      "z": 22,
+      "neutral": true
+    },
+    {
+      "id": "walkFrontFarLower",
+      "group": "limbs",
+      "source": "walk",
+      "sources": [
+        "walk"
+      ],
+      "pose": "walk",
+      "parent": "walkFrontFarUpper",
+      "pivot": [
+        1398,
+        1337
+      ],
+      "bbox": [
+        1232,
+        1254,
+        302,
+        486
+      ],
+      "file": "parts/walkFrontFarLower.png",
+      "sha256": "aa66d7d433b5f926391792675d7429cb1b46a8f1cccb1adb7cfec1ba59847887",
+      "z": 23,
+      "neutral": true
+    },
+    {
+      "id": "walkFrontFarPaw",
+      "group": "limbs",
+      "source": "walk",
+      "sources": [
+        "walk"
+      ],
+      "pose": "walk",
+      "parent": "walkFrontFarLower",
+      "pivot": [
+        1308,
+        1682
+      ],
+      "bbox": [
+        1232,
+        1626,
+        230,
+        196
+      ],
+      "file": "parts/walkFrontFarPaw.png",
+      "sha256": "99b45ab40ebfdcf23c8f136171237793def1ddbd387a594391a23c375f12ec33",
+      "z": 24,
+      "neutral": true
+    },
+    {
+      "id": "walkBody",
+      "group": "body",
+      "source": "walk",
+      "sources": [
+        "walk",
+        "walk-body"
+      ],
+      "pose": "walk",
+      "parent": null,
+      "pivot": [
+        973,
+        1025
+      ],
+      "bbox": [
+        544,
+        576,
+        1182,
+        756
+      ],
+      "file": "parts/walkBody.png",
+      "sha256": "4d020084a178a9ce2e8a0c6c9621e3948ea4b254884b3377a5270dd794430cc6",
+      "z": 25,
+      "neutral": true
+    },
+    {
+      "id": "walkHindNearUpper",
+      "group": "limbs",
+      "source": "walk",
+      "sources": [
+        "walk"
+      ],
+      "pose": "walk",
+      "parent": "walkBody",
+      "pivot": [
+        701,
+        952
+      ],
+      "bbox": [
+        526,
+        710,
+        396,
+        630
+      ],
+      "file": "parts/walkHindNearUpper.png",
+      "sha256": "6be931c1f988c4d5cd321bb53e2d6eecff6b72420f3e07f517c2e930200f8ec6",
+      "z": 26,
+      "neutral": true
+    },
+    {
+      "id": "walkHindNearLower",
+      "group": "limbs",
+      "source": "walk",
+      "sources": [
+        "walk"
+      ],
+      "pose": "walk",
+      "parent": "walkHindNearUpper",
+      "pivot": [
+        711,
+        1240
+      ],
+      "bbox": [
+        484,
+        1140,
+        372,
+        380
+      ],
+      "file": "parts/walkHindNearLower.png",
+      "sha256": "dee5ccd82d4007601aaae903948581ba358fad92fcc95614b4704ec82948020e",
+      "z": 27,
+      "neutral": true
+    },
+    {
+      "id": "walkHindNearPaw",
+      "group": "limbs",
+      "source": "walk",
+      "sources": [
+        "walk"
+      ],
+      "pose": "walk",
+      "parent": "walkHindNearLower",
+      "pivot": [
+        568,
+        1458
+      ],
+      "bbox": [
+        484,
+        1398,
+        228,
+        380
+      ],
+      "file": "parts/walkHindNearPaw.png",
+      "sha256": "3c1260fbae617a2bf6a16eb6c2be7b03092fcbc8f168c1be903d5f0cb95f27c5",
+      "z": 28,
+      "neutral": true
+    },
+    {
+      "id": "walkFrontNearUpper",
+      "group": "limbs",
+      "source": "walk",
+      "sources": [
+        "walk"
+      ],
+      "pose": "walk",
+      "parent": "walkBody",
+      "pivot": [
+        1338,
+        998
+      ],
+      "bbox": [
+        1164,
+        822,
+        364,
+        606
+      ],
+      "file": "parts/walkFrontNearUpper.png",
+      "sha256": "3416c956b38c8adeab10fa5b11be3b8f28d31f051b9f344200d8a6f8ca22e141",
+      "z": 29,
+      "neutral": true
+    },
+    {
+      "id": "walkFrontNearLower",
+      "group": "limbs",
+      "source": "walk",
+      "sources": [
+        "walk"
+      ],
+      "pose": "walk",
+      "parent": "walkFrontNearUpper",
+      "pivot": [
+        1362,
+        1323
+      ],
+      "bbox": [
+        1220,
+        1220,
+        506,
+        548
+      ],
+      "file": "parts/walkFrontNearLower.png",
+      "sha256": "382110667b5dea9c8790385095cc7e37e0ea158268eeae9140bdad31c7ae71c9",
+      "z": 30,
+      "neutral": true
+    },
+    {
+      "id": "walkFrontNearPaw",
+      "group": "limbs",
+      "source": "walk",
+      "sources": [
+        "walk"
+      ],
+      "pose": "walk",
+      "parent": "walkFrontNearLower",
+      "pivot": [
+        1631,
+        1685
+      ],
+      "bbox": [
+        1540,
+        1602,
+        284,
+        284
+      ],
+      "file": "parts/walkFrontNearPaw.png",
+      "sha256": "a9a1db611d1b481e794cb530c67f1c0e11512cebc261337e5e88e9deb205e7f6",
+      "z": 31,
+      "neutral": true
+    },
+    {
+      "id": "costumeNeck",
+      "group": "body",
+      "source": "local",
+      "sources": [
+        "local"
+      ],
+      "pose": "both",
+      "parent": "body",
+      "pivot": [
+        1013,
+        901
+      ],
+      "bbox": [
+        704,
+        792,
+        750,
+        324
+      ],
+      "file": "parts/costumeNeck.png",
+      "sha256": "23fa9744fe7e00d11770aab20b47e4f84094eec612e294cf2bac82c2c3599c8f",
+      "z": 32,
+      "neutral": false
+    },
+    {
+      "id": "head",
+      "group": "head",
+      "source": "head-base",
+      "sources": [
+        "head-base",
+        "master"
+      ],
+      "pose": "both",
+      "parent": null,
+      "pivot": [
+        1005,
+        838
+      ],
+      "bbox": [
+        644,
+        270,
+        724,
+        636
+      ],
+      "file": "parts/head.png",
+      "sha256": "25d69370e4763dc00fc9535df649686d53b2d301973f6781d64a17f38492463f",
+      "z": 33,
+      "neutral": true
+    },
+    {
+      "id": "cheekL",
+      "group": "head",
+      "source": "head-base",
+      "sources": [
+        "head-base",
+        "master"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        744,
+        647
+      ],
+      "bbox": [
+        586,
+        486,
+        292,
+        338
+      ],
+      "file": "parts/cheekL.png",
+      "sha256": "0a4529444dc2401e498694357a08cdefecb4a08204940c7b4d6d46da37fe5169",
+      "z": 34,
+      "neutral": true
+    },
+    {
+      "id": "cheekR",
+      "group": "head",
+      "source": "head-base",
+      "sources": [
+        "head-base",
+        "master"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        1264,
+        647
+      ],
+      "bbox": [
+        1132,
+        486,
+        296,
+        338
+      ],
+      "file": "parts/cheekR.png",
+      "sha256": "9831c5d8283b8ec5f4d3f7375a8c1a099199f5d8d3234a13bf80940ea6474b3d",
+      "z": 35,
+      "neutral": true
+    },
+    {
+      "id": "tuft",
+      "group": "head",
+      "source": "head-base",
+      "sources": [
+        "head-base",
+        "master"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        1005,
+        301
+      ],
+      "bbox": [
+        858,
+        276,
+        286,
+        60
+      ],
+      "file": "parts/tuft.png",
+      "sha256": "821777a121194a5242e4734e3cf519cbd4827e10668ae5461128263fe9a24751",
+      "z": 36,
+      "neutral": true
+    },
+    {
+      "id": "stripeL",
+      "group": "head",
+      "source": "master",
+      "sources": [
+        "master",
+        "head-base"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        925,
+        362
+      ],
+      "bbox": [
+        868,
+        288,
+        122,
+        254
+      ],
+      "file": "parts/stripeL.png",
+      "sha256": "604bebe0c5219b6ea7c5338f0023904d3cade684df63a9b934133c559a62344a",
+      "z": 37,
+      "neutral": true
+    },
+    {
+      "id": "stripeM",
+      "group": "head",
+      "source": "master",
+      "sources": [
+        "master",
+        "head-base"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        1003,
+        349
+      ],
+      "bbox": [
+        950,
+        288,
+        108,
+        204
+      ],
+      "file": "parts/stripeM.png",
+      "sha256": "df818f878bb3f72272573bd81d59cbd48f016a1f9019dafc98dc5217b7895374",
+      "z": 38,
+      "neutral": true
+    },
+    {
+      "id": "stripeR",
+      "group": "head",
+      "source": "master",
+      "sources": [
+        "master",
+        "head-base"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        1075,
+        365
+      ],
+      "bbox": [
+        1014,
+        288,
+        118,
+        250
+      ],
+      "file": "parts/stripeR.png",
+      "sha256": "fe372b8e8e7fab54107a72fe22243b23fd6ced4f5a44bdaaebd57b3e29ce9731",
+      "z": 39,
+      "neutral": true
+    },
+    {
+      "id": "muzzle",
+      "group": "head",
+      "source": "head-base",
+      "sources": [
+        "head-base"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        1005,
+        754
+      ],
+      "bbox": [
+        832,
+        654,
+        340,
+        202
+      ],
+      "file": "parts/muzzle.png",
+      "sha256": "3b7c431b026e19163e5d4b7b0a67253636bd2852487b32802aaf5cda6c883619",
+      "z": 40,
+      "neutral": true
+    },
+    {
+      "id": "earOuterL",
+      "group": "limbs",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        778,
+        387
+      ],
+      "bbox": [
+        612,
+        84,
+        322,
+        458
+      ],
+      "file": "parts/earOuterL.png",
+      "sha256": "4d7f12aa50969d15f2f8555d49f07d1935477802609b968ce5739bee8888e208",
+      "z": 41,
+      "neutral": true
+    },
+    {
+      "id": "earInnerL",
+      "group": "limbs",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "earOuterL",
+      "pivot": [
+        750,
+        351
+      ],
+      "bbox": [
+        626,
+        106,
+        234,
+        374
+      ],
+      "file": "parts/earInnerL.png",
+      "sha256": "550ec7fc7ce8ebcd273a82ade684ebace37e366acba9eed9d706cc77a8f68147",
+      "z": 42,
+      "neutral": true
+    },
+    {
+      "id": "earTuftL",
+      "group": "limbs",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "earOuterL",
+      "pivot": [
+        771,
+        333
+      ],
+      "bbox": [
+        664,
+        168,
+        196,
+        264
+      ],
+      "file": "parts/earTuftL.png",
+      "sha256": "ff6670ec7ba2c0f6a4d6ac3b80c2db80b0f40c743f541906926d10d46bb387e2",
+      "z": 43,
+      "neutral": true
+    },
+    {
+      "id": "earOuterR",
+      "group": "limbs",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        1235,
+        386
+      ],
+      "bbox": [
+        1072,
+        80,
+        326,
+        472
+      ],
+      "file": "parts/earOuterR.png",
+      "sha256": "209643b0aaf4cb8588a77885b337e4b825e660a9871849ad2b46d81a9980b8eb",
+      "z": 44,
+      "neutral": true
+    },
+    {
+      "id": "earInnerR",
+      "group": "limbs",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "earOuterR",
+      "pivot": [
+        1260,
+        350
+      ],
+      "bbox": [
+        1142,
+        104,
+        238,
+        376
+      ],
+      "file": "parts/earInnerR.png",
+      "sha256": "cb5650ff388f6f6c4abad138452041b8524546584f9caccd06534637dae07ab0",
+      "z": 45,
+      "neutral": true
+    },
+    {
+      "id": "earTuftR",
+      "group": "limbs",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "earOuterR",
+      "pivot": [
+        1246,
+        332
+      ],
+      "bbox": [
+        1144,
+        176,
+        198,
+        232
+      ],
+      "file": "parts/earTuftR.png",
+      "sha256": "c6c5292094eba521c047e81c723f319f94f110434a31f072c48bafe7d4e0d681",
+      "z": 46,
+      "neutral": true
+    },
+    {
+      "id": "blushL",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        793,
+        681
+      ],
+      "bbox": [
+        688,
+        614,
+        210,
+        130
+      ],
+      "file": "parts/blushL.png",
+      "sha256": "34f70917dbc6fb407c2ede2e664df741e7ffe5df6d93d64a02a5a4b700300968",
+      "z": 47,
+      "neutral": false
+    },
+    {
+      "id": "blushR",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        1214,
+        681
+      ],
+      "bbox": [
+        1108,
+        614,
+        212,
+        130
+      ],
+      "file": "parts/blushR.png",
+      "sha256": "c35f020a136ac300898efcfd81c68aef34c41fc3707b93cf31d212381455ebb2",
+      "z": 48,
+      "neutral": false
+    },
+    {
+      "id": "scleraL",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        857,
+        581
+      ],
+      "bbox": [
+        778,
+        528,
+        158,
+        128
+      ],
+      "file": "parts/scleraL.png",
+      "sha256": "3e3dc990abfc36d75a4e64bbf33a1e7d6ee4a6fccaeb0788bf2f4f1d402c7340",
+      "z": 49,
+      "neutral": true
+    },
+    {
+      "id": "irisL",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        857,
+        581
+      ],
+      "bbox": [
+        778,
+        502,
+        160,
+        158
+      ],
+      "file": "parts/irisL.png",
+      "sha256": "5f15fb0b940d6a4a030b3d9926caee6d55f8054fffbf2dab4df4812b3b0f0fe5",
+      "z": 50,
+      "neutral": true
+    },
+    {
+      "id": "pupilL",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "irisL",
+      "pivot": [
+        864,
+        581
+      ],
+      "bbox": [
+        832,
+        530,
+        64,
+        104
+      ],
+      "file": "parts/pupilL.png",
+      "sha256": "400f54a9f6bc27401a1bd0d58f9450357222b586b264c5c21c5204da3a8c36cc",
+      "z": 51,
+      "neutral": true
+    },
+    {
+      "id": "glintL",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "irisL",
+      "pivot": [
+        842,
+        571
+      ],
+      "bbox": [
+        816,
+        550,
+        50,
+        46
+      ],
+      "file": "parts/glintL.png",
+      "sha256": "ebcbd28514b9efd7e3b265a127023c3ddc4a7a643f3ddefa677db467c9b47d83",
+      "z": 52,
+      "neutral": true
+    },
+    {
+      "id": "reflectionL",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "irisL",
+      "pivot": [
+        848,
+        613
+      ],
+      "bbox": [
+        752,
+        572,
+        178,
+        90
+      ],
+      "file": "parts/reflectionL.png",
+      "sha256": "a0f5e7c0d0893c0aa227fc02dfde11c7dfc8aa43d00d3b50603f4a6ef25a630d",
+      "z": 53,
+      "neutral": true
+    },
+    {
+      "id": "lowerLidL",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        857,
+        638
+      ],
+      "bbox": [
+        764,
+        550,
+        186,
+        118
+      ],
+      "file": "parts/lowerLidL.png",
+      "sha256": "8bbd081e381b3795513a1d277b09cd79b129bf52203c84e67cef840ac8a28fa4",
+      "z": 54,
+      "neutral": true
+    },
+    {
+      "id": "upperLidL",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        857,
+        540
+      ],
+      "bbox": [
+        764,
+        522,
+        186,
+        138
+      ],
+      "file": "parts/upperLidL.png",
+      "sha256": "f61810c774a737280e84c754cbf98e0a65044e84eb40291c934d56f7e159850a",
+      "z": 55,
+      "neutral": true
+    },
+    {
+      "id": "closedL",
+      "group": "expression",
+      "source": "expression",
+      "sources": [
+        "expression"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        857,
+        582
+      ],
+      "bbox": [
+        754,
+        554,
+        184,
+        100
+      ],
+      "file": "parts/closedL.png",
+      "sha256": "68fd74d0d984969d6c842be4eec204c01d1f5f847d2f2cc87d618a23366079ab",
+      "z": 56,
+      "neutral": false
+    },
+    {
+      "id": "browL",
+      "group": "expression",
+      "source": "expression",
+      "sources": [
+        "expression"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        857,
+        485
+      ],
+      "bbox": [
+        776,
+        446,
+        154,
+        76
+      ],
+      "file": "parts/browL.png",
+      "sha256": "ecab611b8d7861e895dcdb474bf37a84dbd128aaf9f710503d17355b54b93b39",
+      "z": 57,
+      "neutral": false
+    },
+    {
+      "id": "scleraR",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        1147,
+        579
+      ],
+      "bbox": [
+        1070,
+        524,
+        156,
+        132
+      ],
+      "file": "parts/scleraR.png",
+      "sha256": "e2939ad0ea12a9da4e720534ecc52ac5d925254073c7946ed5b131c9479d5949",
+      "z": 58,
+      "neutral": true
+    },
+    {
+      "id": "irisR",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        1147,
+        579
+      ],
+      "bbox": [
+        1068,
+        500,
+        160,
+        158
+      ],
+      "file": "parts/irisR.png",
+      "sha256": "caa3ee392d10afd02335e80ad1bd4f5db2c2e1e3f8507944a96e5a3f910f17da",
+      "z": 59,
+      "neutral": true
+    },
+    {
+      "id": "pupilR",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "irisR",
+      "pivot": [
+        1141,
+        581
+      ],
+      "bbox": [
+        1110,
+        530,
+        62,
+        104
+      ],
+      "file": "parts/pupilR.png",
+      "sha256": "191e09088ff26f320ba8a66615fc246921f1bfe84c67ce5f8376794f1dc817b4",
+      "z": 60,
+      "neutral": true
+    },
+    {
+      "id": "glintR",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "irisR",
+      "pivot": [
+        1123,
+        575
+      ],
+      "bbox": [
+        1102,
+        554,
+        44,
+        46
+      ],
+      "file": "parts/glintR.png",
+      "sha256": "1149bd2ca1867d9698e8d10d60871622c7ad2ad88988a617bb0269feb7e0a864",
+      "z": 61,
+      "neutral": true
+    },
+    {
+      "id": "reflectionR",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "irisR",
+      "pivot": [
+        1156,
+        611
+      ],
+      "bbox": [
+        1074,
+        570,
+        178,
+        90
+      ],
+      "file": "parts/reflectionR.png",
+      "sha256": "9e4b4b7edf1265e8add25830f71e2b54774f6b09993bb73de2bbf432160e5248",
+      "z": 62,
+      "neutral": true
+    },
+    {
+      "id": "lowerLidR",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        1147,
+        638
+      ],
+      "bbox": [
+        1058,
+        550,
+        176,
+        120
+      ],
+      "file": "parts/lowerLidR.png",
+      "sha256": "da90633a35c255180924d3f95b16aae1994d11505d891404532cecf112eb7b5a",
+      "z": 63,
+      "neutral": true
+    },
+    {
+      "id": "upperLidR",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        1147,
+        538
+      ],
+      "bbox": [
+        1060,
+        520,
+        178,
+        132
+      ],
+      "file": "parts/upperLidR.png",
+      "sha256": "7b7693718584f5d70fb2e0b242f0bb9d8f30838e6e706f3abb01813579c2f882",
+      "z": 64,
+      "neutral": true
+    },
+    {
+      "id": "closedR",
+      "group": "expression",
+      "source": "expression",
+      "sources": [
+        "expression"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        1147,
+        582
+      ],
+      "bbox": [
+        1068,
+        554,
+        184,
+        100
+      ],
+      "file": "parts/closedR.png",
+      "sha256": "d243dfcbcf6b8c766ab553576941d31aaa2badd2987fb77f293f87185e730ab6",
+      "z": 65,
+      "neutral": false
+    },
+    {
+      "id": "browR",
+      "group": "expression",
+      "source": "expression",
+      "sources": [
+        "expression"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        1147,
+        485
+      ],
+      "bbox": [
+        1074,
+        448,
+        156,
+        80
+      ],
+      "file": "parts/browR.png",
+      "sha256": "dc5c5b3899333c5bcc38e30bcc9fe797e035e2da553b7462766b584d639a9723",
+      "z": 66,
+      "neutral": false
+    },
+    {
+      "id": "nose",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "muzzle",
+      "pivot": [
+        1004,
+        727
+      ],
+      "bbox": [
+        934,
+        684,
+        140,
+        92
+      ],
+      "file": "parts/nose.png",
+      "sha256": "57d407732944c6d444c80c79ad62fc6325cf464ea6ebefca4002b527b7935aaf",
+      "z": 67,
+      "neutral": true
+    },
+    {
+      "id": "mouthClosed",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "muzzle",
+      "pivot": [
+        1004,
+        767
+      ],
+      "bbox": [
+        930,
+        744,
+        152,
+        84
+      ],
+      "file": "parts/mouthClosed.png",
+      "sha256": "a6a9abfcf1ed533802ed4b4f654fb97d937f1b4b6a5c62c44e5bbbafe38611a0",
+      "z": 68,
+      "neutral": true
+    },
+    {
+      "id": "mouthOpen",
+      "group": "expression",
+      "source": "expression",
+      "sources": [
+        "expression"
+      ],
+      "pose": "both",
+      "parent": "muzzle",
+      "pivot": [
+        1004,
+        768
+      ],
+      "bbox": [
+        874,
+        748,
+        262,
+        154
+      ],
+      "file": "parts/mouthOpen.png",
+      "sha256": "017a721b42beb39c6bead4e8d3d4c2722a183f90ad2181f2414c19cf6efc54de",
+      "z": 69,
+      "neutral": false
+    },
+    {
+      "id": "tongue",
+      "group": "expression",
+      "source": "expression",
+      "sources": [
+        "expression"
+      ],
+      "pose": "both",
+      "parent": "mouthOpen",
+      "pivot": [
+        1005,
+        847
+      ],
+      "bbox": [
+        938,
+        822,
+        138,
+        78
+      ],
+      "file": "parts/tongue.png",
+      "sha256": "e1d4a904d250ab16ff91cad683c26259bc4fbc3b1bb77f2ec17e57e43d881954",
+      "z": 70,
+      "neutral": false
+    },
+    {
+      "id": "whiskersL",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "muzzle",
+      "pivot": [
+        890,
+        763
+      ],
+      "bbox": [
+        514,
+        718,
+        422,
+        276
+      ],
+      "file": "parts/whiskersL.png",
+      "sha256": "b42cef5262c6f8300a3e37dd739d0f1c381d41b27d758b42ff65f3d8ffd1e717",
+      "z": 71,
+      "neutral": true
+    },
+    {
+      "id": "whiskersR",
+      "group": "expression",
+      "source": "master",
+      "sources": [
+        "master"
+      ],
+      "pose": "both",
+      "parent": "muzzle",
+      "pivot": [
+        1116,
+        763
+      ],
+      "bbox": [
+        1064,
+        712,
+        402,
+        256
+      ],
+      "file": "parts/whiskersR.png",
+      "sha256": "8bf2aef3b37e610c8a917bdff3369b079822469cb6cdd51676a2c51383041ef5",
+      "z": 72,
+      "neutral": true
+    },
+    {
+      "id": "costumeHead",
+      "group": "head",
+      "source": "local",
+      "sources": [
+        "local"
+      ],
+      "pose": "both",
+      "parent": "head",
+      "pivot": [
+        1002,
+        293
+      ],
+      "bbox": [
+        734,
+        18,
+        544,
+        366
+      ],
+      "file": "parts/costumeHead.png",
+      "sha256": "5609ed1f49e287d3dafa0837383d84d601b684374802e426e9b7c1a9f9fbf096",
+      "z": 73,
+      "neutral": false
+    }
+  ],
+  "eyes": {
+    "L": {
+      "path": [
+        [
+          793,
+          563
+        ],
+        [
+          823,
+          532,
+          881,
+          534,
+          908,
+          576
+        ],
+        [
+          921,
+          596,
+          923,
+          613,
+          915,
+          623
+        ],
+        [
+          893,
+          655,
+          795,
+          645,
+          793,
+          563
+        ]
+      ],
+      "clip": [
+        "scleraL",
+        "irisL",
+        "pupilL",
+        "glintL",
+        "reflectionL"
+      ]
+    },
+    "R": {
+      "path": [
+        [
+          1210,
+          559
+        ],
+        [
+          1176,
+          529,
+          1123,
+          533,
+          1098,
+          573
+        ],
+        [
+          1083,
+          596,
+          1080,
+          613,
+          1091,
+          625
+        ],
+        [
+          1115,
+          655,
+          1207,
+          645,
+          1210,
+          559
+        ]
+      ],
+      "clip": [
+        "scleraR",
+        "irisR",
+        "pupilR",
+        "glintR",
+        "reflectionR"
+      ]
+    }
+  },
+  "poses": {
+    "seated": {
+      "root": "body",
+      "head": "head",
+      "anchor": [
+        1005,
+        838
+      ]
+    },
+    "walk": {
+      "root": "walkBody",
+      "head": "head",
+      "anchor": [
+        1556,
+        770
+      ],
+      "facing": "right",
+      "parentOverride": {
+        "costumeNeck": "walkBody"
+      },
+      "legs": {
+        "walkHindFar": {
+          "depth": "far",
+          "kind": "hind",
+          "parts": [
+            "walkHindFarUpper",
+            "walkHindFarLower",
+            "walkHindFarPaw"
+          ],
+          "joints": [
+            "hip",
+            "knee",
+            "hock"
+          ],
+          "pivots": [
+            [
+              1014,
+              969
+            ],
+            [
+              996,
+              1232
+            ],
+            [
+              910,
+              1463
+            ]
+          ],
+          "toeBase": [
+            1025,
+            1669
+          ],
+          "sole": [
+            1062,
+            1739
+          ]
+        },
+        "walkFrontFar": {
+          "depth": "far",
+          "kind": "front",
+          "parts": [
+            "walkFrontFarUpper",
+            "walkFrontFarLower",
+            "walkFrontFarPaw"
+          ],
+          "joints": [
+            "shoulder",
+            "elbow",
+            "wrist"
+          ],
+          "pivots": [
+            [
+              1447,
+              993
+            ],
+            [
+              1398,
+              1337
+            ],
+            [
+              1308,
+              1682
+            ]
+          ],
+          "toeBase": [
+            1349,
+            1735
+          ],
+          "sole": [
+            1340,
+            1809
+          ]
+        },
+        "walkHindNear": {
+          "depth": "near",
+          "kind": "hind",
+          "parts": [
+            "walkHindNearUpper",
+            "walkHindNearLower",
+            "walkHindNearPaw"
+          ],
+          "joints": [
+            "hip",
+            "knee",
+            "hock"
+          ],
+          "pivots": [
+            [
+              701,
+              952
+            ],
+            [
+              711,
+              1240
+            ],
+            [
+              568,
+              1458
+            ]
+          ],
+          "toeBase": [
+            578,
+            1667
+          ],
+          "sole": [
+            603,
+            1767
+          ]
+        },
+        "walkFrontNear": {
+          "depth": "near",
+          "kind": "front",
+          "parts": [
+            "walkFrontNearUpper",
+            "walkFrontNearLower",
+            "walkFrontNearPaw"
+          ],
+          "joints": [
+            "shoulder",
+            "elbow",
+            "wrist"
+          ],
+          "pivots": [
+            [
+              1338,
+              998
+            ],
+            [
+              1362,
+              1323
+            ],
+            [
+              1631,
+              1685
+            ]
+          ],
+          "toeBase": [
+            1680,
+            1750
+          ],
+          "sole": [
+            1734,
+            1873
+          ]
+        }
+      },
+      "tailSpine": [
+        [
+          610,
+          960
+        ],
+        [
+          510,
+          1060
+        ],
+        [
+          398,
+          1172
+        ],
+        [
+          254,
+          1245
+        ],
+        [
+          129,
+          1192
+        ],
+        [
+          65,
+          1082
+        ]
+      ],
+      "headRegistration": {
+        "model": "thin-plate-spline",
+        "smoothing": 100,
+        "anchorFront": [
+          794,
+          717
+        ],
+        "projectedPivot": [
+          1732,
+          863
+        ],
+        "whiskers": {
+          "whiskersL": [
+            [
+              901,
+              739
+            ],
+            [
+              1649,
+              785
+            ],
+            [
+              [
+                0.806,
+                0.148
+              ],
+              [
+                -0.039,
+                0.874
+              ]
+            ]
+          ],
+          "whiskersR": [
+            [
+              1104,
+              735
+            ],
+            [
+              1810,
+              780
+            ],
+            [
+              [
+                0.475,
+                0.033
+              ],
+              [
+                -0.047,
+                0.803
+              ]
+            ]
+          ]
+        },
+        "frontXY_walkXY": [
+          [
+            670,
+            100,
+            1412,
+            255
+          ],
+          [
+            630,
+            183,
+            1358,
+            347
+          ],
+          [
+            624,
+            257,
+            1344,
+            411
+          ],
+          [
+            643,
+            378,
+            1340,
+            517
+          ],
+          [
+            642,
+            472,
+            1330,
+            553
+          ],
+          [
+            680,
+            498,
+            1348,
+            594
+          ],
+          [
+            718,
+            456,
+            1402,
+            577
+          ],
+          [
+            776,
+            177,
+            1491,
+            322
+          ],
+          [
+            856,
+            262,
+            1543,
+            391
+          ],
+          [
+            908,
+            300,
+            1560,
+            413
+          ],
+          [
+            907,
+            331,
+            1582,
+            449
+          ],
+          [
+            1001,
+            283,
+            1624,
+            401
+          ],
+          [
+            1091,
+            292,
+            1689,
+            408
+          ],
+          [
+            1133,
+            271,
+            1727,
+            391
+          ],
+          [
+            1233,
+            166,
+            1817,
+            328
+          ],
+          [
+            1346,
+            98,
+            1908,
+            269
+          ],
+          [
+            1384,
+            216,
+            1916,
+            351
+          ],
+          [
+            1365,
+            366,
+            1885,
+            480
+          ],
+          [
+            1361,
+            423,
+            1888,
+            515
+          ],
+          [
+            1358,
+            479,
+            1878,
+            548
+          ],
+          [
+            1336,
+            517,
+            1869,
+            572
+          ],
+          [
+            1291,
+            459,
+            1853,
+            542
+          ],
+          [
+            841,
+            364,
+            1543,
+            464
+          ],
+          [
+            1161,
+            358,
+            1778,
+            462
+          ],
+          [
+            703,
+            184,
+            1432,
+            321
+          ],
+          [
+            707,
+            248,
+            1419,
+            368
+          ],
+          [
+            690,
+            281,
+            1411,
+            425
+          ],
+          [
+            740,
+            379,
+            1435,
+            492
+          ],
+          [
+            1307,
+            184,
+            1872,
+            343
+          ],
+          [
+            1301,
+            218,
+            1865,
+            375
+          ],
+          [
+            1331,
+            286,
+            1872,
+            402
+          ],
+          [
+            994,
+            352,
+            1676,
+            464
+          ],
+          [
+            1002,
+            476,
+            1722,
+            574
+          ],
+          [
+            909,
+            529,
+            1652,
+            608
+          ],
+          [
+            1087,
+            522,
+            1783,
+            605
+          ],
+          [
+            933,
+            383,
+            1644,
+            487
+          ],
+          [
+            1072,
+            390,
+            1750,
+            494
+          ],
+          [
+            655,
+            546,
+            1344,
+            610
+          ],
+          [
+            641,
+            568,
+            1335,
+            633
+          ],
+          [
+            600,
+            645,
+            1316,
+            659
+          ],
+          [
+            637,
+            692,
+            1348,
+            718
+          ],
+          [
+            708,
+            767,
+            1415,
+            799
+          ],
+          [
+            752,
+            793,
+            1450,
+            821
+          ],
+          [
+            838,
+            842,
+            1526,
+            856
+          ],
+          [
+            927,
+            858,
+            1633,
+            877
+          ],
+          [
+            994,
+            885,
+            1704,
+            899
+          ],
+          [
+            1049,
+            883,
+            1754,
+            882
+          ],
+          [
+            1138,
+            880,
+            1797,
+            852
+          ],
+          [
+            1188,
+            852,
+            1822,
+            827
+          ],
+          [
+            1285,
+            796,
+            1862,
+            782
+          ],
+          [
+            1342,
+            719,
+            1887,
+            732
+          ],
+          [
+            1388,
+            680,
+            1904,
+            690
+          ],
+          [
+            1412,
+            636,
+            1911,
+            665
+          ],
+          [
+            1399,
+            601,
+            1906,
+            646
+          ],
+          [
+            780,
+            561,
+            1538,
+            638
+          ],
+          [
+            847,
+            536,
+            1600,
+            614
+          ],
+          [
+            863,
+            582,
+            1604,
+            655
+          ],
+          [
+            931,
+            645,
+            1670,
+            705
+          ],
+          [
+            873,
+            641,
+            1611,
+            703
+          ],
+          [
+            863,
+            549,
+            1606,
+            623
+          ],
+          [
+            862,
+            620,
+            1603,
+            685
+          ],
+          [
+            843,
+            571,
+            1588,
+            644
+          ],
+          [
+            1071,
+            645,
+            1774,
+            707
+          ],
+          [
+            1156,
+            534,
+            1816,
+            613
+          ],
+          [
+            1142,
+            581,
+            1806,
+            651
+          ],
+          [
+            1141,
+            544,
+            1807,
+            620
+          ],
+          [
+            1147,
+            621,
+            1804,
+            682
+          ],
+          [
+            1125,
+            575,
+            1793,
+            646
+          ],
+          [
+            1097,
+            559,
+            1782,
+            632
+          ],
+          [
+            1082,
+            606,
+            1775,
+            677
+          ],
+          [
+            1174,
+            538,
+            1826,
+            614
+          ],
+          [
+            1228,
+            561,
+            1850,
+            633
+          ],
+          [
+            1131,
+            639,
+            1800,
+            699
+          ],
+          [
+            1194,
+            608,
+            1832,
+            677
+          ],
+          [
+            714,
+            612,
+            1452,
+            694
+          ],
+          [
+            686,
+            620,
+            1401,
+            710
+          ],
+          [
+            698,
+            693,
+            1421,
+            756
+          ],
+          [
+            779,
+            696,
+            1544,
+            754
+          ],
+          [
+            1277,
+            604,
+            1872,
+            662
+          ],
+          [
+            846,
+            742,
+            1603,
+            785
+          ],
+          [
+            948,
+            709,
+            1708,
+            765
+          ],
+          [
+            995,
+            725,
+            1750,
+            775
+          ],
+          [
+            1054,
+            706,
+            1789,
+            760
+          ],
+          [
+            1004,
+            756,
+            1751,
+            802
+          ],
+          [
+            1006,
+            790,
+            1745,
+            825
+          ],
+          [
+            942,
+            817,
+            1683,
+            849
+          ],
+          [
+            1082,
+            836,
+            1777,
+            847
+          ],
+          [
+            1150,
+            755,
+            1822,
+            782
+          ],
+          [
+            901,
+            739,
+            1649,
+            785
+          ],
+          [
+            1102,
+            733,
+            1810,
+            780
+          ],
+          [
+            939,
+            331,
+            1618,
+            437
+          ],
+          [
+            989,
+            308,
+            1642,
+            421
+          ],
+          [
+            1022,
+            353,
+            1704,
+            459
+          ],
+          [
+            908,
+            439,
+            1641,
+            540
+          ],
+          [
+            763,
+            633,
+            1514,
+            693
+          ],
+          [
+            683,
+            663,
+            1392,
+            739
+          ],
+          [
+            738,
+            664,
+            1489,
+            724
+          ],
+          [
+            640,
+            664,
+            1339,
+            687
+          ],
+          [
+            654,
+            688,
+            1364,
+            732
+          ],
+          [
+            745,
+            708,
+            1508,
+            763
+          ],
+          [
+            831,
+            232,
+            1524,
+            367
+          ],
+          [
+            640,
+            316,
+            1352,
+            457
+          ],
+          [
+            800,
+            310,
+            1508,
+            433
+          ],
+          [
+            768,
+            378,
+            1456,
+            497
+          ],
+          [
+            1174,
+            290,
+            1789,
+            403
+          ],
+          [
+            1249,
+            320,
+            1833,
+            428
+          ],
+          [
+            1332,
+            355,
+            1870,
+            458
+          ],
+          [
+            1380,
+            288,
+            1905,
+            406
+          ],
+          [
+            1308,
+            399,
+            1856,
+            497
+          ],
+          [
+            1258,
+            701,
+            1854,
+            740
+          ],
+          [
+            1303,
+            648,
+            1877,
+            700
+          ],
+          [
+            1193,
+            804,
+            1829,
+            802
+          ],
+          [
+            995,
+            797,
+            1732,
+            834
+          ],
+          [
+            1236,
+            581,
+            1855,
+            649
+          ],
+          [
+            1172,
+            630,
+            1826,
+            689
+          ],
+          [
+            1217,
+            829,
+            1834,
+            810
+          ],
+          [
+            1099,
+            859,
+            1781,
+            853
+          ],
+          [
+            616,
+            603,
+            1324,
+            647
+          ],
+          [
+            629,
+            616,
+            1331,
+            653
+          ]
+        ]
+      }
+    }
+  }
+}
